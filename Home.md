@@ -1,11 +1,11 @@
-# ¿Quién soy?
+## ¿Quién soy?
 Soy Javier Martínez ([jmrtzma](https://github.com/jmrtzma)) estudiante de **Ingeniería de Robótica Software** en la **Universidad Rey Juan Carlos**.
 
-# Información
+## Información
 Voy a realizar el Trabajo de Fin de Grado en el curso 2021/2022, teniendo como objetivo aplicar técnicas de Machine Learning en sistemas robóticos de bajo coste.  
 Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobre mi progreso desarrollando el TFG.
 
-# Contenidos
+## Contenidos
 * [Octubre 2021]()
 * Noviembre 2021
 * Diciembre 2021
@@ -15,5 +15,5 @@ Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobr
 * Abril 2022
 * Mayo 2022
 
-# Tutor
+## Tutor
 Julio Vega ([jmvega](https://github.com/jmvega))
