@@ -1,0 +1,19 @@
+# ¿Quién soy?
+Soy Javier Martínez estudiante de Ingeniería de Robótica Software en la Universidad Rey Juan Carlos.
+
+# Información
+Voy a realizar el Trabajo de Fin de Grado en el curso 2021/2022, teniendo como objetivo aplicar técnicas de Machine Learning en sistemas robóticos de bajo coste.
+Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobre mi progreso desarrollando el TFG.
+
+# Contenidos
+* [Octubre 2021]()
+* Noviembre 2021
+* Diciembre 2021
+* Enero 2022
+* Febrero 2022
+* Marzo 2022
+* Abril 2022
+* Mayo 2022
+
+# Tutor
+Julio Vega ([jmvega](https://github.com/jmvega))
