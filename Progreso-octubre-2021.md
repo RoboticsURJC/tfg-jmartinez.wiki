@@ -9,4 +9,4 @@ Recetas de [configuración de Raspberry Pi](https://github.com/jmvega/tfg-jmarti
 Prueba de funcionamiento de una webcam USB en Raspberry Pi ([código](https://github.com/jmvega/tfg-jmartinez/blob/main/src/rpi_webcam_tests/display_webcam.py)).
 
 * **Testeos y tutoriales realizados:**    
-Tutorial de [Tensorflow](https://blog.tensorflow.org/2019/11/how-to-get-started-with-machine.html?hl=es-419) de reconocimiento de gestos usando Arduino. El desarrollo y los resultados obtenidos se encuentran [aquí]().
+Tutorial de [Tensorflow](https://blog.tensorflow.org/2019/11/how-to-get-started-with-machine.html?hl=es-419) de reconocimiento de gestos usando Arduino. El desarrollo y los resultados obtenidos se encuentran [aquí](https://github.com/jmvega/tfg-jmartinez/wiki/Reconocimiento-de-gestos-usando-Arduino-Nano-33-BLE).
