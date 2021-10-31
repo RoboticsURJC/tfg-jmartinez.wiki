@@ -1,0 +1,12 @@
+## Semana 1 y 2 (21/10/2021 - 4/11/2021)
+Primeras dos semanas dedicadas a la investigación y familiarización con el tema elegido.
+* **Lecturas realizadas:**  
+[Integración de redes neuronales en sistemas empotrados. Clasificación de imagen con RaspberryPi (TFG)](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfgs/2020-TFG-IntegracionRedesNeuronalesEnSE.pdf)  
+[Controlador visual basado en Deep Learning para la conducción autónoma en robots reales (TFM)](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfms/2020-TFM-DeepLearningAutonomusNavigation.pdf)
+
+* **Contenido propio realizado:**  
+Recetas de [configuración de Raspberry Pi](https://github.com/jmvega/tfg-jmartinez/blob/main/recetas/2021.30.10-Configuracion_Raspberry.txt) e [instalación de Tensorflow](https://github.com/jmvega/tfg-jmartinez/blob/main/recetas/2021.30.10-Instalacion_TensorFlow.txt).
+
+* **Testeos y tutoriales realizados:**  
+Prueba de funcionamiento de una webcam USB en Raspberry Pi ([código](https://github.com/jmvega/tfg-jmartinez/blob/main/src/rpi_webcam_tests/display_webcam.py)).  
+Tutorial de [Tensorflow](https://blog.tensorflow.org/2019/11/how-to-get-started-with-machine.html?hl=es-419) de reconocimiento de gestos usando Arduino. El desarrollo y los resultados obtenidos se encuentran [aquí]().
