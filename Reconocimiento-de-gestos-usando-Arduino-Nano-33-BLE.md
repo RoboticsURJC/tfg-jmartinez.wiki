@@ -8,6 +8,7 @@ Antes de todo, para asegurarme de que el acelerómetro de nuestro Arduino funcio
 
 ### Paso 2. Captura de datos de entrenamiento
 Para capturar los datos de entrenamiento usé el Serial Monitor del IDE de Arduino, ejecutando el fichero mencionado anteriormente realizaba el gesto deseado y los datos del movimiento me salían por pantalla en el Serial Monitor. Realicé el movimient varias veces para recopilar la mayor cantidad de datos posible y después lo pegaba todo en un fichero .csv. Los dos ficheros de datos que generé son [punch.csv](https://github.com/jmvega/tfg-jmartinez/blob/main/src/reconocimiento_gestos_arduino/training_data/punch.csv) (puñetazo) y [flex.csv](https://github.com/jmvega/tfg-jmartinez/blob/main/src/reconocimiento_gestos_arduino/training_data/flex.csv) (flexión de brazo).
+![](https://github.com/jmvega/tfg-jmartinez/tree/main/wiki/octubre2021/reconocimiento_gestos/punch_training.gif)
 
 
 Continuará...
