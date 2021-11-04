@@ -1,3 +1,5 @@
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/octubre2021/portada.png)
+
 ## Semana 1 y 2 (21/10/2021 - 4/11/2021)
 Primeras dos semanas dedicadas a la investigación y familiarización con el tema elegido.
 * **Lecturas realizadas:**  
