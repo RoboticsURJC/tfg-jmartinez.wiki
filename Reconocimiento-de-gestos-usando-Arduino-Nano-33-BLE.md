@@ -1,3 +1,5 @@
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/octubre2021/reconocimientoGestosArduino/portada.png)
+
 ## Introducción
 Recorriendo la página oficial de [TensorFlow](https://www.tensorflow.org/?hl=es-419) me topé con una sección de [demos y tutoriales](https://www.tensorflow.org/lite/tutorials?hl=es-419) para todas las plataformas muy completa. Me llamó la atención el tutorial de [reconocimiento de gestos](https://blog.tensorflow.org/2019/11/how-to-get-started-with-machine.html?hl=es-419) y aproveché que tenía ese Arduino en casa para llevarlo a cabo. En está página de la wiki explicaré lo que he hecho en el tutorial y enseñaré mis resultados. Podéis encontrar en este [paquete](https://github.com/jmvega/tfg-jmartinez/tree/main/src/reconocimiento_gestos_arduino) todo el código que usé y por lo tanto probarlo vosotros mismos con el modelo que ya entrené previamente.
 
