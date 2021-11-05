@@ -7,8 +7,8 @@ Primeras dos semanas dedicadas a la investigación y familiarización con el tem
 [Controlador visual basado en Deep Learning para la conducción autónoma en robots reales (TFM)](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfms/2020-TFM-DeepLearningAutonomusNavigation.pdf)
 
 * **Contenido propio realizado:**  
-Recetas de [configuración de Raspberry Pi](https://github.com/jmvega/tfg-jmartinez/blob/main/recetas/2021.30.10-Configuracion_Raspberry.txt) e [instalación de Tensorflow](https://github.com/jmvega/tfg-jmartinez/blob/main/recetas/2021.30.10-Instalacion_TensorFlow.txt).  
-Prueba de funcionamiento de una webcam USB en Raspberry Pi ([código](https://github.com/jmvega/tfg-jmartinez/blob/main/src/rpi_webcam_tests/display_webcam.py)).
+Recetas de [configuración de Raspberry Pi](https://github.com/jmvega/tfg-jmartinez/blob/main/recetas/2021.30.10-RaspberryConfiguracionRemoto.txt) e [instalación de Tensorflow](https://github.com/jmvega/tfg-jmartinez/blob/main/recetas/2021.30.10-InstalacionTensorFlow.txt).  
+Prueba de funcionamiento de una webcam USB en Raspberry Pi ([código](https://github.com/jmvega/tfg-jmartinez/blob/main/src/rpiWebcamTests/displayWebcam.py)).
 
 * **Testeos y tutoriales realizados:**    
 Tutorial de Tensorflow de reconocimiento de gestos usando Arduino. El desarrollo y los resultados obtenidos se encuentran [aquí](https://github.com/jmvega/tfg-jmartinez/wiki/Reconocimiento-de-gestos-usando-Arduino-Nano-33-BLE).
