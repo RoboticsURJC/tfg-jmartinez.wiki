@@ -4,4 +4,5 @@
 > * [Contenidos](https://github.com/jmvega/tfg-jmartinez/wiki#contenidos)
 > * [Tutor](https://github.com/jmvega/tfg-jmartinez/wiki#tutor)
 ## Mi progreso
-* [Progreso de Octubre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-octubre-2021)
+* [Progreso de octubre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-octubre-2021)
+* [Progreso de noviembre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-noviembre-2021)
