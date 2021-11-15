@@ -5,4 +5,4 @@
 Capítulo 1 y 2 de [Multiple View Geometry in Computer Vision](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/docs/MultipleViewGeometryInComputerVision(Second%20Edition).pdf).
 
 * **Testeos:**  
-Comparativa entre PiCamera vs WebCam USB usando un detector de objetos (aquí)[https://github.com/jmvega/tfg-jmartinez/wiki/Object-Detection-%7C-PiCamera-vs-WebCam-USB]
+Comparativa entre PiCamera vs WebCam USB usando un detector de objetos [aquí](https://github.com/jmvega/tfg-jmartinez/wiki/Object-Detection-%7C-PiCamera-vs-WebCam-USB)
