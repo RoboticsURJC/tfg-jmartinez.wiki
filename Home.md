@@ -8,7 +8,7 @@ Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobr
 
 ## Contenidos
 * [Octubre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-octubre-2021)
-* Noviembre 2021
+* [Noviembre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-noviembre-2021)
 * Diciembre 2021
 * Enero 2022
 * Febrero 2022
