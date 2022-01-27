@@ -1,6 +1,6 @@
 ## Semana 1, 2 y 3 (1/01/2022 - 26/01/2022)
 
-Semanas de investigación para elegir el que será finalmente el tema definitivo del TFG. 
+Semanas de investigación para elegir el que será finalmente el tema definitivo del TFG.  
 TEMA FINAL: **Reconocimiento de expresiones faciales en un sistema de bajo coste**
 
 Documentos que de momento podrían servir de ayuda:
