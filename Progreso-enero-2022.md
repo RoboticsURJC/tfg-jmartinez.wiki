@@ -10,3 +10,8 @@ Documentos que de momento podrían servir de ayuda:
 * [TFG Elvira García Mariño](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfgs/TFG-Elvira-Garcia-Mari%C3%B1o.pdf) - Diseño e implementación de un sistema de reconocimiento facial para la caracterización de personas
 * [TFG Jose Luis Cernuda Cueto](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfgs/TFG-Jose-Luis-Cernuda-Cueto.pdf) - Sistema de detección de emociones para su aplicación en navegación semántica
 * [TFM Sergio Ballano Pablo](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfms/TFM-Sergio-Ballano.pdf) - Evaluación de un Sistema Multimodal de Reconocimiento de Emociones
+
+Herramientas que pueden ser útiles:
+
+* [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace)
+* [Face Mesh MediaPipe](https://google.github.io/mediapipe/solutions/face_mesh)
