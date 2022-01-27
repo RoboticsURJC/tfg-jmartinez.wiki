@@ -13,3 +13,6 @@ TEMA FINAL: **Reconocimiento de expresiones faciales en un sistema de bajo coste
 **Herramientas que pueden ser útiles:**
 * [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace)
 * [Face Mesh MediaPipe](https://google.github.io/mediapipe/solutions/face_mesh)
+
+**Datasets que puede ser útiles:**
+* [FER-2013](https://www.kaggle.com/msambare/fer2013)
