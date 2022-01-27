@@ -7,3 +7,4 @@
 * [Progreso de octubre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-octubre-2021)
 * [Progreso de noviembre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-noviembre-2021)
 * [Progreso de diciembre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-diciembre-2021)
+* [Progreso de enero 2022](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-enero-2022)
