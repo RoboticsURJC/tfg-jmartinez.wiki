@@ -3,15 +3,13 @@
 Semanas de investigación para elegir el que será finalmente el tema definitivo del TFG.  
 TEMA FINAL: **Reconocimiento de expresiones faciales en un sistema de bajo coste**
 
-Documentos que de momento podrían servir de ayuda:
-
+**Documentos que de momento podrían servir de ayuda:**
 * [TFG Adrián Sáez de la Pascua](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfgs/TFG-Adrian-Saez.pdf) - Deep learning para el reconocimiento facial de emociones básicas
 * [TFG Andrea Velarde Chávez](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfgs/TFG-Andrea-Velarde-Chavez.pdf) - Desarrollo de una Herramienta para Reconocimiento de Expresiones Faciales
 * [TFG Elvira García Mariño](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfgs/TFG-Elvira-Garcia-Mari%C3%B1o.pdf) - Diseño e implementación de un sistema de reconocimiento facial para la caracterización de personas
 * [TFG Jose Luis Cernuda Cueto](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfgs/TFG-Jose-Luis-Cernuda-Cueto.pdf) - Sistema de detección de emociones para su aplicación en navegación semántica
 * [TFM Sergio Ballano Pablo](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfms/TFM-Sergio-Ballano.pdf) - Evaluación de un Sistema Multimodal de Reconocimiento de Emociones
 
-Herramientas que pueden ser útiles:
-
+**Herramientas que pueden ser útiles:**
 * [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace)
 * [Face Mesh MediaPipe](https://google.github.io/mediapipe/solutions/face_mesh)
