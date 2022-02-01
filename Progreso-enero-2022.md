@@ -34,3 +34,8 @@ Rendimiento: tiempo real.
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/enero2022/happy.png)
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/enero2022/surprised.png)
+
+### Emopy
+Código fuente: https://github.com/thoughtworksarts/EmoPy
+
+Tengo que resolver problemas con las librerías.
