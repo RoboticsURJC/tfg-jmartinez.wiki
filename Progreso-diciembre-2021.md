@@ -31,4 +31,6 @@ Busco cuál es la mejor versión de ROS que pueda llegar a funcionar en una Rasp
 
 Una vez con ROS instalado decidí probar la Raspberry Pi Camera Module V2 con ROS, para ello usé [raspicam-node](https://github.com/UbiquityRobotics/raspicam_node) y conseguí que me compilara instalando estas [dependencias y paquetes](https://github.com/jmvega/tfg-jmartinez/blob/main/recetas/RaspiCamNodeDependencies.txt).
 
+Sin embargo no conseguí compilar el paquete de rviz en la Raspberry, aún así ejecuté rviz en un ordenador portátil y leí los datos del topic de la cámara a través de la red.
+
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/diciembre2021/ejecucion_raspicam_node.png)
