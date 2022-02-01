@@ -1,3 +1,5 @@
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/enero2022/portada.png)
+
 ## Semana 1, 2 y 3 (1/01/2022 - 26/01/2022)
 
 Semanas de investigación para elegir el que será finalmente el tema definitivo del TFG.  
