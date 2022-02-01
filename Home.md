@@ -11,9 +11,9 @@ Meses de investigación y aprendizaje para encontrar un tema de TFG:
 * [Octubre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-octubre-2021)
 * [Noviembre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-noviembre-2021)
 * [Diciembre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-diciembre-2021)
-* [Enero 2022](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-enero-2022)
 
 Desarrollo del TFG:
+* [Enero 2022](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-enero-2022)
 * Febrero 2022
 * Marzo 2022
 * Abril 2022
