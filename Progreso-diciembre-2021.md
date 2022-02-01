@@ -1,3 +1,5 @@
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/diciembre2021/portada.png)
+
 ## Semana 1, 2, 3 y 4 (2/12/2021 - 23/12/2021)
 
 * **Lecturas realizadas:**  
