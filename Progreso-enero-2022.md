@@ -28,7 +28,7 @@ Comenzamos el proyecto y los objetivos de esta semana son:
 El ordenador de pruebas será un equipo portátil con un procesador i7-7700HQ y una tarjeta gráfica GTX 1050.
 
 ### Emotion-detection
-Código fuente: https://github.com/atulapra/Emotion-detection
+Código fuente: https://github.com/atulapra/Emotion-detection  
 Rendimiento: tiempo real.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/enero2022/happy.png)
