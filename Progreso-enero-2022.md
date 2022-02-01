@@ -17,3 +17,18 @@ TEMA FINAL: **Reconocimiento de expresiones faciales en un sistema de bajo coste
 
 **Datasets que puede ser útiles:**
 * [FER-2013](https://www.kaggle.com/msambare/fer2013)
+
+## Semana 4 (27/01/2022 - 2/02/2022)
+
+Comenzamos el proyecto y los objetivos de esta semana son:
+* Probar (en un ordenador con GPU) una aplicación de reconocimiento de emociones ya programada y ver que funciona bien.
+
+El ordenador de pruebas será un equipo portátil con un procesador i7-7700HQ y una tarjeta gráfica GTX 1050.
+
+### Emotion-detection
+Código fuente: https://github.com/atulapra/Emotion-detection
+Rendimiento: tiempo real.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/enero2022/happy.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/enero2022/surprised.png)
