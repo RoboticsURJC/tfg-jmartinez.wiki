@@ -7,10 +7,13 @@ Voy a realizar el Trabajo de Fin de Grado en el curso 2021/2022, teniendo como o
 Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobre mi progreso desarrollando el TFG.
 
 ## Contenidos
+Meses de investigación y aprendizaje para encontrar un tema de TFG:
 * [Octubre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-octubre-2021)
 * [Noviembre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-noviembre-2021)
 * [Diciembre 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-diciembre-2021)
 * [Enero 2022](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-enero-2022)
+
+Desarrollo del TFG:
 * Febrero 2022
 * Marzo 2022
 * Abril 2022
