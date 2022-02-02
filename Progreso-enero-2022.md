@@ -11,6 +11,7 @@ TEMA FINAL: **Reconocimiento de expresiones faciales en un sistema de bajo coste
 * [TFG Elvira García Mariño](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfgs/TFG-Elvira-Garcia-Mari%C3%B1o.pdf) - Diseño e implementación de un sistema de reconocimiento facial para la caracterización de personas
 * [TFG Jose Luis Cernuda Cueto](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfgs/TFG-Jose-Luis-Cernuda-Cueto.pdf) - Sistema de detección de emociones para su aplicación en navegación semántica
 * [TFM Sergio Ballano Pablo](https://github.com/jmvega/tfg-jmartinez/blob/main/aux/tfms/TFM-Sergio-Ballano.pdf) - Evaluación de un Sistema Multimodal de Reconocimiento de Emociones
+* [Real-Time Emotion Recognition from Facial Images using Raspberry Pi II](https://www.researchgate.net/publication/308189789_Real-time_emotion_recognition_from_facial_images_using_Raspberry_Pi_II/references)
 
 **Herramientas que pueden ser útiles:**
 * [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace)
