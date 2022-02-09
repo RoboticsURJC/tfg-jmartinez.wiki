@@ -42,8 +42,6 @@ Si ejecutamos lo mencionado anteriormente obtenemos una media de **8fps**.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibBasic.png)
 
-![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibBasic.gif)
-
 Partir desde este punto para seguir desarrollando nuestro detector de expresiones me parecía **desastroso** porque ya no conseguíamos que esto corriera en tiempo real, entonces intenté mejorar su desempeño.
 
 #### Test 2
@@ -56,8 +54,6 @@ Haciendo este cambio en el script ya conseguí un rendimiento de **30fps de medi
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibCascade1.png)
 
-![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibCascade1.gif)
-
 #### Test 3
 
 El código de este test se puede encontrar en [test3.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/dlibTest/test3.py)
@@ -65,5 +61,3 @@ El código de este test se puede encontrar en [test3.py](https://github.com/jmve
 Jugando con los **parámetros de la función detectMultiScale()** del detector de caras de OpenCv me di cuenta de que podía mejorar todavía más el rendimiento de nuestra aplicación. Cambiando el **scaleFactor** de **1.05** a **1.2** conseguí **multiplicar por 2 el rendimiento**, obteniendo una **media de 60fps**. Además se detectaban menos **falsos positivos**.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibCascade2.png)
-
-![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibCascade2.gif)
