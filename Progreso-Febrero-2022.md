@@ -1,3 +1,5 @@
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/portada.png)
+
 ## Semana 1 (2/02/2022 - 9/02/2022)
 
 **Objetivo:** buscar y analizar que algoritmos de reconocimiento de puntos faciales son más rápidos y eficientes en una Raspberry Pi 4.
