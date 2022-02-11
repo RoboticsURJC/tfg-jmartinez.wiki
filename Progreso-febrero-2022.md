@@ -42,7 +42,7 @@ Si ejecutamos lo mencionado anteriormente obtenemos una media de **0.6fps** y po
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibBasic.png)
 
-![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibBasicExe.png)
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibBasic.gif)
 
 Partir desde este punto para seguir desarrollando nuestro detector de expresiones me parecía **desastroso** porque ya no conseguíamos que esto corriera en tiempo real, entonces intenté mejorar su desempeño.
 
@@ -56,7 +56,7 @@ Haciendo este cambio en el script ya conseguí un rendimiento de **2.5fps de med
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibCascade1.png)
 
-![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibCascade1Exe.png)
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibCascade1.gif)
 
 A parte de no tener un buen rendimiento computacionalmente hablando, tenía muchos fallos en las detecciones.
 
@@ -68,7 +68,7 @@ Jugando con los **parámetros de la función detectMultiScale()** del detector d
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibCascade2.png)
 
-![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibCascade2Exe.png)
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibCascade2.gif)
 
 ### Threads para mejorar latencia
 
@@ -109,6 +109,8 @@ El código de este test se puede encontrar en [test1.py](https://github.com/jmve
 Aquí realizaré una prueba general tal cómo se explica en el tutorial de la página oficial de Google. Podemos ver que obtenemos un rendimiento de unos 6fps de media, pero una detección de puntos faciales muy robusta.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipe.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipe.gif)
 
 #### Test 2
 
