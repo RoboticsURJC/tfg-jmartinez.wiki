@@ -98,9 +98,9 @@ En la siguiente gráfica podemos ver una comparativa entre el test 3 usando la P
 En este apartado estudiaré el funcionamiento de MediaPipe Face Mesh (más información [aquí](https://google.github.io/mediapipe/solutions/face_mesh.html)) en la Raspberry Pi 4. Este método es capaz de estimar 468 puntos 3D en la cara.
 
 Para instalar mediapipe en una Raspberry Pi 4 he tenido que instalar una versión especial.
-´´´
+```
 pip3 install mediapipe-rpi4
-´´´
+```
 
 #### Test 1
 
