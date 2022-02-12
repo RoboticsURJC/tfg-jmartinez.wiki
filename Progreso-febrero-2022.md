@@ -118,6 +118,6 @@ Ahora probaré el mismo código pero usando la clase [PiVideoStream](https://git
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipePiVideoStream.png)
 
-### Comparativa: MediaPipe vs dlib
+### OpenFace
 
 POR HACER...
