@@ -104,7 +104,7 @@ pip3 install mediapipe-rpi4
 
 #### Test 1
 
-El código de este test se puede encontrar en [test1.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipe/test1.py)
+El código de este test se puede encontrar en [test1.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test1.py)
 
 Aquí realizaré una prueba general tal cómo se explica en el tutorial de la página oficial de Google. Podemos ver que obtenemos un rendimiento de unos 6fps de media, pero una detección de puntos faciales muy robusta.
 
