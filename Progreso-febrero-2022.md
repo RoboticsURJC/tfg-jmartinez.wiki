@@ -170,3 +170,7 @@ optional arguments:
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/rostrosGirados.png)
 
 Podemos observar que **MediaPipe** sale **claramente victorioso** en todas las situaciones.
+
+## Semana 3 (16/02/2022 - 23/02/2022)
+
+**Objetivo:** aprovechar los 4 núcleos de la Raspberry Pi 4 usando threads y de esta manera aumentar el rendimiento de MediaPipe.
