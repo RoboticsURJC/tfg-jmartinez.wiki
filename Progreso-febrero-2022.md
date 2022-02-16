@@ -155,10 +155,18 @@ optional arguments:
   --time TIME  Duracion en segundos del guardado de datos (int). Default: 30s
 ```
 
-**Analizaremos** los scripts en las siguientes **situaciones**:
+**Analizaremos** los algoritmos en las siguientes **situaciones**:
 * **Buenas condiciones lumínicas**
 * **Malas condiciones lumínicas**
 * **Rostros parcialmente cubiertos**
 * **Rostros girados**
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/buenaLuz.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/malaLuz.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/rostrosParcialmenteCubiertos.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/rostrosGirados.png)
+
+Podemos observar que MediaPipe sale claramente victorioso en todas las situaciones.
