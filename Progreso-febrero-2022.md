@@ -70,7 +70,9 @@ A parte de no tener un buen rendimiento computacionalmente hablando, tenía much
 
 El código de este test se puede encontrar en [test3.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/dlibTest/test3.py)
 
-Jugando con los **parámetros de la función detectMultiScale()** del detector de caras de OpenCv me di cuenta de que podía mejorar todavía más el rendimiento de nuestra aplicación. Cambiando el **scaleFactor** de **1.05** a **1.2** conseguí **multiplicar por 2 el rendimiento**, obteniendo una **media de 6fps**. Además se detectaban menos **falsos positivos**.
+Jugando con los **parámetros de la función detectMultiScale()** del detector de caras de OpenCv me di cuenta de que podía mejorar todavía más el rendimiento de nuestra aplicación. Cambiando el **scaleFactor** de **1.05** a **1.2** conseguí **multiplicar por 2 el rendimiento**, obteniendo una **media de 5.5fps**. Además se detectaban menos **falsos positivos**.
+
+Aquí podemos ver una comparativa entre el test 1, 2 y 3.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibTest1Test2Test3.png)
 
@@ -78,32 +80,32 @@ Jugando con los **parámetros de la función detectMultiScale()** del detector d
 
 ### Threads para mejorar latencia
 
-Investigando por internet descubrí que se podían usar threads para mejorar la latencia leyendo fotogramas de la PiCamera, aumentando así los fps. Más información en [este](https://www.pyimagesearch.com/2015/12/28/increasing-raspberry-pi-fps-with-python-and-opencv/) tutorial.
+6fps como máximo me parecían **muy pocos**, y sobre todo me parecía poco que **únicamente mostrando la imagen por pantalla** el rendimiento del programa fuese de **20fps de media**. Entonces, investigando por internet descubrí que se podían usar **threads para mejorar la latencia** leyendo fotogramas de la PiCamera, **aumentando así los fps**. Más información en [este](https://www.pyimagesearch.com/2015/12/28/increasing-raspberry-pi-fps-with-python-and-opencv/) tutorial.
 
 El tutorial indica como crear una clase en la que se encapsula toda la lógica, la clase será [PiVideoStream](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/piVideoStream/PiVideoStream.py) que tendrá los siguientes métodos:
 * **start():** lanza el thread para leer frames
 * **read():** devuelve el último frame leído
 * **stop():** detiene el thread
 
-Gracias a esta técnica, ahora sin carga computacional conseguimos partir de una media de 90fps. A continuación podemos ver una comparativa entre usar la técnica y no, observamos una gran diferencia.
+Gracias a esta técnica, ahora **sin carga computacional** conseguimos partir de una media de **90fps**. A continuación podemos ver una comparativa entre usar la técnica y no, observamos una gran diferencia.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsBasicPiVideoStream.png)
 
-### Librería dlib con PiVideoStream
+### Librería dlib con PiVideoStream (test 4 dlib)
 
-Hemos comprobado en el apartado anterior que leer frames usando threads mejora la tasa de fotogramas por segundo en crudo, lo incorporaremos ahora en el último [test de dlib](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-3) para ver si existe una mejora.
+Hemos comprobado en el apartado anterior que **leer frames usando threads** mejora la **tasa de fotogramas por segundo en crudo**, lo incorporaremos ahora en el último [test de dlib](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-3) para ver si existe una mejora.
 
 El código se encuentra en el [test4.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/dlibTest/test4.py)
 
-En la siguiente gráfica podemos ver una comparativa entre el test 3 usando la PiCamera de la forma tradicional y el test 4 leyendo con threads. Observamos que el rendimiento mejora de **6fps** a **8fps**.
+En la siguiente gráfica podemos ver una comparativa entre el **test 3** usando la **PiCamera de la forma tradicional** y el **test 4** **leyendo con threads**. Observamos que el rendimiento mejora de **5.5fps** a **7fps**.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsDlibTest3Test4.png)
 
 ### MediaPipe
 
-En este apartado estudiaré el funcionamiento de MediaPipe Face Mesh (más información [aquí](https://google.github.io/mediapipe/solutions/face_mesh.html)) en la Raspberry Pi 4. Este método es capaz de estimar 468 puntos 3D en la cara.
+En este apartado estudiaré el funcionamiento de MediaPipe Face Mesh (más información [aquí](https://google.github.io/mediapipe/solutions/face_mesh.html)) en la Raspberry Pi 4. Este método es capaz de estimar **468 puntos 3D** en la cara.
 
-Para instalar mediapipe en una Raspberry Pi 4 he tenido que instalar una versión especial.
+Para instalar mediapipe en una Raspberry Pi 4 he tenido que instalar una **versión especial**.
 ```
 pip3 install mediapipe-rpi4
 ```
@@ -112,7 +114,7 @@ pip3 install mediapipe-rpi4
 
 El código de este test se puede encontrar en [test1.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test1.py)
 
-Aquí realizaré una prueba general tal cómo se explica en el tutorial de la página oficial de Google. Podemos ver que obtenemos un rendimiento de unos 6fps de media, pero una detección de puntos faciales muy robusta.
+Aquí realizaré una **prueba general** tal cómo se explica en el **tutorial** de la página oficial de **Google**. Podemos ver que obtenemos un rendimiento de unos **5.5fps de media**, pero una **detección de puntos faciales muy robusta.**
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeTest1.png)
 
@@ -120,10 +122,13 @@ Aquí realizaré una prueba general tal cómo se explica en el tutorial de la p�
 
 #### Test 2
 
-Ahora probaré el mismo código pero usando la clase [PiVideoStream](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/piVideoStream/PiVideoStream.py) para leer los frames de la Picamera, podemos ver que el rendimiento aumenta un poco. El código está en [test2.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test2.py).
+Ahora probaré el **mismo código** pero usando la clase [PiVideoStream](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/piVideoStream/PiVideoStream.py) para leer los frames de la Picamera, podemos ver que el **rendimiento aumenta un poco**. El código está en [test2.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test2.py).
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeTest1Test2.png)
 
 ### MediaPipe vs dlib
 
+Hemos analizado las **dos librerías** más importantes de reconocimiento de puntos faciales y hemos sacado en claro que los [test4](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#librer%C3%ADa-dlib-con-pivideostream) (dlib) y [test2](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-2-1) (MediaPipe) son los que mejores resultados en cuanto a rendimiento han obtenido. En este apartado los **enfrentaremos** para ver con cual de ellos finalmente **nos quedamos**.
+
+#### Rendimiento
 
