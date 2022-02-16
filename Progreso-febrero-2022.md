@@ -128,7 +128,34 @@ Ahora probaré el **mismo código** pero usando la clase [PiVideoStream](https:/
 
 ### MediaPipe vs dlib
 
-Hemos analizado las **dos librerías** más importantes de reconocimiento de puntos faciales y hemos sacado en claro que los [test4](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#librer%C3%ADa-dlib-con-pivideostream) (dlib) y [test2](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-2-1) (MediaPipe) son los que mejores resultados en cuanto a rendimiento han obtenido. En este apartado los **enfrentaremos** para ver con cual de ellos finalmente **nos quedamos**.
+Hemos analizado las **dos librerías** más importantes de reconocimiento de puntos faciales y hemos sacado en claro que los [test4 (dlib)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#librer%C3%ADa-dlib-con-pivideostream) y [test2 (MediaPipe)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-2-1) son los que mejores resultados en cuanto a rendimiento han obtenido. En este apartado los **enfrentaremos** para ver con cual de ellos finalmente **nos quedamos**.
 
 #### Rendimiento
 
+Comparando el **rendimiento** de ambos podemos ver que **el de MediaPipe es ligeramente superior** (1 o 2 fps por arriba)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeTest2vsDlibTest4.png)
+
+#### Fallos
+
+En este apartado partiremos de **la hipótesis de que siempre hay una cara** en la imagen, entonces compararemos los **siguientes fallos:**
+
+* **Falsos positivos** (sólo puede haber una detección)
+* **No detección de ningún rostro** (tiene que haber uno)
+
+Para ello los scripts de test tienen un flag **--savebugs** que lo que activará será **guardar en un fichero .csv un 1** si en dicho frame se encuentra **algún fallo** de los descritos anteriormente o un **0 si no hay ningún fallo**, esto lo realizará a lo largo del **tiempo**.
+
+```
+usage: test1.py [-h] [--savefps] [--savebugs] [--time TIME]
+
+optional arguments:
+  -h, --help   show this help message and exit
+  --savefps    Activa el guardado de fps en fichero .csv
+  --savebugs   Activa el guardado de fallos del algoritmo en fichero .csv
+  --time TIME  Duracion en segundos del guardado de datos (int). Default: 30s
+```
+
+**Analizaremos** los scripts en las siguientes **situaciones**:
+* **Buenas condiciones lumínicas**
+* **Malas condiciones lumínicas**
+* **Rostros parcialmente cubiertos**
