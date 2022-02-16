@@ -159,3 +159,6 @@ optional arguments:
 * **Buenas condiciones lumínicas**
 * **Malas condiciones lumínicas**
 * **Rostros parcialmente cubiertos**
+* **Rostros girados**
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/buenaLuz.png)
