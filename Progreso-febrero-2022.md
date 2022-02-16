@@ -116,7 +116,7 @@ Aquí realizaré una prueba general tal cómo se explica en el tutorial de la p�
 
 Ahora probaré el mismo código pero usando la clase [PiVideoStream](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/piVideoStream/PiVideoStream.py) para leer los frames de la Picamera, podemos ver que el rendimiento aumenta un poco. El código está en [test2.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test2.py).
 
-![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeTest2.png)
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeTest1Test2.png)
 
 ### MediaPipe vs dlib
 
