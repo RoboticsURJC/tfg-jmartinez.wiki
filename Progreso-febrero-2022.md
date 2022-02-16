@@ -1,6 +1,6 @@
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/portada.png)
 
-## Semana 1 (2/02/2022 - 9/02/2022)
+## Semana 1 y 2 (2/02/2022 - 16/02/2022)
 
 **Objetivo:** buscar y analizar que algoritmos de reconocimiento de puntos faciales son más rápidos y eficientes en una Raspberry Pi 4.
 
@@ -169,4 +169,4 @@ optional arguments:
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/rostrosGirados.png)
 
-Podemos observar que MediaPipe sale claramente victorioso en todas las situaciones.
+Podemos observar que **MediaPipe** sale **claramente victorioso** en todas las situaciones.
