@@ -11,13 +11,19 @@ El procedimiento se divide en dos fases:
 * **Detección de la cara** (HOG + Linear SVM o MMOD CNN)
 * **Detección de los puntos de referencia** (Árboles de regresión, más info [aquí](http://kth.diva-portal.org/smash/get/diva2:713097/FULLTEXT01))
 
-A continuación realizaré unos test para comprobar el **rendimiento** de este algoritmo en nuestra **Raspberry Pi 4**. Para ello programaré unos scripts en los que ejecutaré el algoritmo y calcularé la **media de FPS** para mostrarlo por pantalla en tiempo de ejecución. A su vez, si el script se ejecuta con el flag **--savefps** de la siguiente manera, se guardarán los datos de FPS en un fichero .csv durante el tiempo indicado en el segundo argumento.
+A continuación realizaré unos test para comprobar el **rendimiento** de este algoritmo en nuestra **Raspberry Pi 4**. Para ello programaré unos scripts en los que ejecutaré el algoritmo y calcularé la **media de FPS** para mostrarlo por pantalla en tiempo de ejecución. A su vez, si el script se ejecuta con el flag **--savefps**, se guardarán los datos de FPS en un fichero .csv durante el tiempo indicado en el argumento **--time**. El argumento **--savebugs** lo explicaré más adelante.
 ```
-test.py --savefps 20
-```
-Un ejemplo de fichero es [fps_dlib_basic.csv](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/dataFPS/dlibTest/fps_dlib_basic.csv), como podemos ver los datos se guardan de la forma: **fps_average, execution_time**
+usage: test1.py [-h] [--savefps] [--savebugs] [--time TIME]
 
-Además he creado un script [plotData.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/plotData.py) que dibuja los datos de estos ficheros .csv en una gráfica, de esta manera podremos comparar el rendimiento de los distintos test.
+optional arguments:
+  -h, --help   show this help message and exit
+  --savefps    Activa el guardado de fps en fichero .csv
+  --savebugs   Activa el guardado de fallos del algoritmo en fichero .csv
+  --time TIME  Duracion en segundos del guardado de datos (int). Default: 30s
+```
+Un ejemplo de fichero es [fps_dlib_test3.csv](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/dataFPS/dlibTest/fps_dlib_test3.csv), como podemos ver los datos se guardan de la forma: **fps_average, execution_time**
+
+Además he creado un script [plotDataFPS.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/plotData.py) que dibuja los datos de estos ficheros .csv en una gráfica, de esta manera podremos comparar el rendimiento de los distintos test.
 
 El script recibe como argumento los **ficheros .csv a plottear** (mínimo 1)
 ```
