@@ -145,6 +145,8 @@ En este apartado partiremos de **la hipótesis de que siempre hay una cara** en 
 
 Para ello los scripts de test tienen un flag **--savebugs** que lo que activará será **guardar en un fichero .csv un 1** si en dicho frame se encuentra **algún fallo** de los descritos anteriormente o un **0 si no hay ningún fallo**, esto lo realizará a lo largo del **tiempo**.
 
+En el test de **MediaPipe** sólo tendré en cuenta **el segundo fallo de los dos**, porque el primero se puede controlar indicando que únicamente detecte 1 cara.
+
 ```
 usage: test1.py [-h] [--savefps] [--savebugs] [--time TIME]
 
