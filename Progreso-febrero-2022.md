@@ -197,19 +197,19 @@ Otra de las propuestas de mejora es crear un **hilo que se encargue del procesam
 
 Viendo este panorama en el que en vez de mejorar el rendimiento lo hemos disminuido, me puse a buscar **posibles mejoras**.
 
-#### Optimización 1 (cambio del dibujo de la malla)
+### Optimización 1 (cambio del dibujo de la malla)
 
 La **primera optimización** consiste en buscar la forma de **dibujar la malla de la cara que menos recursos consuma**. Para ello además creé una clase [FaceMesh](https://github.com/jmvega/tfg-jmartinez/blob/main/src/faceMesh/FaceMesh.py) en la que encapsularemos todo el código referente a la malla de la cara a partir de ahora. El código final de esta optimización lo podéis encontrar en [test4.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test4.py)
 
 Veamos ahora una **comparativa** entre el **test 2** y este nuevo **test 4** con la optimizaión del dibujo de la malla de la cara.
 
-![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeTest2Test3.png)
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeTest2Test4.png)
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/nuevaMalla.png)
 
 Podemos ver que **el rendimiento ha aumentado** con esta nueva representación de la malla más **liviana**.
 
-#### Optimización 2 (no dibujar la malla)
+### Optimización 2 (no dibujar la malla)
 
 Pensando en el futuro esta sería una clara optimización, ya que **nuestro objetivo es mostrar una predicción de la expresión** de la cara de la persona y **no la malla**.
 
