@@ -176,3 +176,43 @@ Podemos observar que **MediaPipe** sale **claramente victorioso** en todas las s
 ## Semana 3 (16/02/2022 - 23/02/2022)
 
 **Objetivo:** aprovechar los 4 núcleos de la Raspberry Pi 4 usando threads y de esta manera aumentar el rendimiento de MediaPipe.
+
+Actualmente nuestro programa está compuesto por **dos hilos**. El primero de ellos se encarga de **leer frames de la PiCamera** y el segundo se encarga de **todo lo demás en nuestro main**.
+
+La nueva propuesta de mejora es crear otro hilo que se encargue de toda la interfaz gráfica, para ello he creado la clase [GraphicInterface.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/graphicInterface/GraphicInterface.py) que tiene los siguientes métodos:
+* start(): lanza el hilo que se encargará de mostrar por pantalla la interfaz gráfica continuamente.
+* put_image(image): incluye la imagen pasada como argumento en la interfaz gráfica.
+* put_text(text, location, color, size, thickness): incluye el texto pasado como argumento en la interfaz gráfica con los parámetros de configuración que se indican.
+* stop(): para la ejecución de la interfaz gráfica
+
+El nuevo código de este test se encuentra en [test3.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test3.py).
+
+Veamos ahora una comparativa entre el último test 2 y este nuevo test 3 con la mejora del hilo para la interfaz gráfica.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeTest2Test3.png)
+
+Al ver los resultados nos llevamos una gran sorpresa viendo que el rendimiento disminuye, cosa que ahora mismo no logro entender.
+
+Otra de las propuestas de mejora es crear un hilo que se encargue del procesamiento de la malla de la cara, cosa que en esta semana no he conseguido y no sé si finalmente se podrá conseguir.
+
+Viendo este panorama en el que en vez de mejorar el rendimiento lo hemos disminuido, me puse a buscar posibles mejoras.
+
+#### Optimización 1 (cambio del dibujo de la malla)
+
+La primera optimización consiste en buscar la forma de dibujar la malla de la cara que menos recursos consuma. Para ello además creé una clase [FaceMesh](https://github.com/jmvega/tfg-jmartinez/blob/main/src/faceMesh/FaceMesh.py) en la que encapsularemos todo el código referente a la malla de la cara a partir de ahora. El código final de esta optimización lo podéis encontrar en [test4.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test4.py)
+
+Veamos ahora una comparativa entre el test 2 y este nuevo test 4 con la optimizaión del dibujo de la malla de la cara.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeTest2Test3.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/nuevaMalla.png)
+
+#### Optimización 2 (no dibujar la malla)
+
+Pensando en el futuro esta sería una clara optimización, ya que nuestro objetivo es mostrar una predicción de la expresión de la cara de la persona y no la malla.
+
+Veamos cuánta mejora hay comparándolo con la optimización anterior.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeSinMallaTest4.png)
+
+Vemos una mejora de unos 2fps, aunque esperaba una mejora superior.
