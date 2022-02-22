@@ -194,6 +194,8 @@ Podemos observar que **MediaPipe** sale **claramente victorioso** en todas las s
 
 **Objetivo:** aprovechar los 4 núcleos de la Raspberry Pi 4 usando threads y de esta manera aumentar el rendimiento de MediaPipe.
 
+### Optimización 1 (uso de threads)
+
 Actualmente nuestro programa está compuesto por **dos hilos**. El primero de ellos se encarga de **leer frames de la PiCamera** y el segundo se encarga de **todo lo demás en nuestro main**.
 
 La nueva propuesta de mejora es crear **otro hilo** que se encargue de toda la **interfaz gráfica**, para ello he creado la clase [GraphicInterface.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/graphicInterface/GraphicInterface.py) que tiene los siguientes métodos:
@@ -214,7 +216,7 @@ Otra de las propuestas de mejora es crear un **hilo que se encargue del procesam
 
 Viendo este panorama en el que en vez de mejorar el rendimiento lo hemos disminuido, me puse a buscar **posibles mejoras**.
 
-### Optimización 1 (cambio del dibujo de la malla)
+### Optimización 2 (cambio del dibujo de la malla)
 
 La **primera optimización** consiste en buscar la forma de **dibujar la malla de la cara que menos recursos consuma**. Para ello además creé una clase [FaceMesh](https://github.com/jmvega/tfg-jmartinez/blob/main/src/faceMesh/FaceMesh.py) en la que encapsularemos todo el código referente a la malla de la cara a partir de ahora. El código final de esta optimización lo podéis encontrar en [test4.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test4.py)
 
@@ -226,7 +228,7 @@ Veamos ahora una **comparativa** entre el **test 2** y este nuevo **test 4** con
 
 Podemos ver que **el rendimiento ha aumentado** con esta nueva representación de la malla más **liviana**.
 
-### Optimización 2 (no dibujar la malla)
+### Optimización 3 (no dibujar la malla)
 
 Pensando en el futuro esta sería una clara optimización, ya que **nuestro objetivo es mostrar una predicción de la expresión** de la cara de la persona y **no la malla**.
 
