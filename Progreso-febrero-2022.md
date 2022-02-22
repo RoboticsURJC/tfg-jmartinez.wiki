@@ -1,4 +1,21 @@
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/portada.png)
+## Ínice
+[**SEMANA 1 Y 2**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#semana-1-y-2-2022022---16022022)
+* [Librería dlib](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#librer%C3%ADa-dlib)
+     * [Test 1](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-1)
+     * [Test 2](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-2)
+     * [Test 3](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-3)
+
+* [Threads para mejorar latencia](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#threads-para-mejorar-latencia)
+* [Librería dlib con PiVideoStream (test 4 dlib)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#librer%C3%ADa-dlib-con-pivideostream-test-4-dlib)  
+* [MediaPipe](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#mediapipe)
+    * [Test 1](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-1-1)
+    * [Test 2](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-2-1)
+* [MediaPipe vs dlib](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#mediapipe-vs-dlib)
+    * [Rendimiento](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#rendimiento)
+    * [Fallos](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#fallos)
+
+[**SEMANA 3**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#semana-3-16022022---23022022)
 
 ## Semana 1 y 2 (2/02/2022 - 16/02/2022)
 
