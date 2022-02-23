@@ -1,5 +1,5 @@
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/portada.png)
-## Ínice
+## Índice
 [**SEMANA 1 Y 2 (2/02/2022 - 16/02/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#semana-1-y-2-2022022---16022022)
 * [Librería dlib](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#librer%C3%ADa-dlib)
      * [Test 1](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-1)
