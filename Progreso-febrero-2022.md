@@ -239,3 +239,22 @@ Veamos cuánta mejora hay comparándolo con la optimización anterior.
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeSinMallaTest4.png)
 
 Vemos una mejora de unos **2 fps**, aunque esperaba una mejora superior.
+
+## Semana 4 (23/02/2022 - 3/03/2022)
+
+**Objetivo:** entrenamiento de un modelo de SVM que sea capaz de detectar expresiones faciales basándose en la información obtenida de la malla de MediaPipe.
+
+### Estudio de los rasgos faciales principales en una expresión
+
+Empezaré estudiando cuáles son los rasgos faciales que más influyen a la hora de expresar emociones con la cara, para ello nos ayudaremos de la siguiente imagen.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/expresionesABC.jpg)  
+Fuente: [ABC](https://www.abc.es/ciencia/20140205/abci-cara-solo-expresa-cuatro-201402041430.html?ref=https%3A%2F%2Fwww.abc.es%2Fciencia%2F20140205%2Fabci-cara-solo-expresa-cuatro-201402041430.html)
+
+Nuestro entrenamiento se va a basar en la distancia entre puntos faciales característicos, por lo tanto debemos observar cuáles son los puntos de toda la malla que más nos ayudarán en esta tarea. Al ejecutarse en un sistema de bajo coste no podemos elegir todos los puntos (que sería los más óptimo) porque tendríamos que calcular en cada iteración 219024 distancias.
+
+Observando la imagen obtenemos la siguiente información útil:
+* **Cara 1 (sorpresa):** cejas en forma de "U" y muy separadas de los ojos, nariz estirada, no hay arrugas en la zona de los pómulos, la boca está abierta y los ojos también están muy abiertos.
+* **Cara 2 (enfado):** cejas muy cercanas a los ojos y muy cercanas entre ellas, hay mucha frente, los ojos no están tan abiertos, existen arrugas encima de la boca, la nariz está mas alargada horizontalmente, la boca tiene una forma característica.
+* **Cara 3 (disgusto):** ojos casi cerrados, nariz encogida, arrugas encima de la boca características, boca medio abierta con forma característica.
+* **Cara 4 (alegría):** ojos bastante abiertos, arrugas encima de la boca características, boca sonriente.
