@@ -19,6 +19,9 @@
 * [Optimización 2 (cambio del dibujo de la malla)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#optimizaci%C3%B3n-2-cambio-del-dibujo-de-la-malla)
 * [Optimización 3 (no dibujar la malla)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#optimizaci%C3%B3n-3-no-dibujar-la-malla)
 
+[**SEMANA 4 (23/02/2022 - 3/03/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#semana-4-23022022---3032022)
+* [Estudio de los rasgos faciales principales en una expresión](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#estudio-de-los-rasgos-faciales-principales-en-una-expresi%C3%B3n)
+
 ## Semana 1 y 2 (2/02/2022 - 16/02/2022)
 
 **Objetivo:** buscar y analizar que algoritmos de reconocimiento de puntos faciales son más rápidos y eficientes en una Raspberry Pi 4.
