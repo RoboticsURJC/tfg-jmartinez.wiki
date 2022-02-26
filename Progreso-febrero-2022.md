@@ -261,3 +261,22 @@ Observando la imagen obtenemos la siguiente información útil:
 * **Cara 2 (enfado):** cejas muy cercanas a los ojos y muy cercanas entre ellas, hay mucha frente, los ojos no están tan abiertos, existen arrugas encima de la boca, la nariz está mas alargada horizontalmente, la boca tiene una forma característica.
 * **Cara 3 (disgusto):** ojos casi cerrados, nariz encogida, arrugas encima de la boca características, boca medio abierta con forma característica.
 * **Cara 4 (alegría):** ojos bastante abiertos, arrugas encima de la boca características, boca sonriente.
+
+Procesando las información anterior, concluimos con que necesitamos obtener las coordenadas de las siguientes zonas de la cara:
+* **Cejas**
+* **Ojos**
+* **Nariz**
+* **Labios**
+* **Arrugas de los pómulos**
+
+Lo primero que hice fue buscar un mapa que contenga todos los índices de cada uno de los puntos de la malla, encontré el siguiente en el repositorio oficial de [MediaPipe](https://github.com/google/mediapipe/blob/master/mediapipe/modules/face_geometry/data/canonical_face_model_uv_visualization.png)
+
+![](https://github.com/google/mediapipe/blob/master/mediapipe/modules/face_geometry/data/canonical_face_model_uv_visualization.png)
+
+Es un mapa muy denso con los 468 puntos, por lo tanto diseñaré mi propia versión del mapa con los índices esenciales que necesitaremos. Observando las fotos en las que yo mismo tengo puesta la malla, consigo diferenciar cuáles de los puntos del mapa son los que identifican las zonas de la cara buscadas.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/mapaMediaPipe.png)
+
+Gracias a este nuevo mapa personalizado tendremos a nuestra disposición, de una forma fácil y rápida, cada uno de los índices que necesitaremos. Acabaré probando con un script a dibujar cada uno de esos puntos en sus respectivas coordenadas para comprobar que he hecho bien el mapa.
+
+PONER FOTO
