@@ -250,12 +250,12 @@ Vemos una mejora de unos **2 fps**, aunque esperaba una mejora superior.
 
 ### Estudio de los rasgos faciales principales en una expresión
 
-Empezaré estudiando cuáles son los rasgos faciales que más influyen a la hora de expresar emociones con la cara, para ello nos ayudaremos de la siguiente imagen.
+Empezaré estudiando cuáles son los **rasgos faciales que más influyen** a la hora de expresar emociones con la cara, para ello nos ayudaremos de la siguiente imagen.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/expresionesABC.jpg)  
 Fuente: [ABC](https://www.abc.es/ciencia/20140205/abci-cara-solo-expresa-cuatro-201402041430.html?ref=https%3A%2F%2Fwww.abc.es%2Fciencia%2F20140205%2Fabci-cara-solo-expresa-cuatro-201402041430.html)
 
-Nuestro entrenamiento se va a basar en la distancia entre puntos faciales característicos, por lo tanto debemos observar cuáles son los puntos de toda la malla que más nos ayudarán en esta tarea. Al ejecutarse en un sistema de bajo coste no podemos elegir todos los puntos (que sería los más óptimo) porque tendríamos que calcular en cada iteración 219024 distancias.
+**Nuestro entrenamiento** se va a basar en la **distancia entre puntos faciales** característicos, por lo tanto debemos observar cuáles son los puntos de toda la malla que más nos **ayudarán** en esta tarea. Al ejecutarse en un **sistema de bajo coste** no podemos elegir todos los puntos (que sería los más óptimo) porque tendríamos que calcular en cada iteración **219024 distancias.**
 
 Observando la imagen obtenemos la siguiente información útil:
 * **Cara 1 (sorpresa):** cejas en forma de "U" y muy separadas de los ojos, nariz estirada, no hay arrugas en la zona de los pómulos, la boca está abierta y los ojos también están muy abiertos.
@@ -270,16 +270,40 @@ Procesando las información anterior, concluimos con que necesitamos obtener las
 * **Labios**
 * **Arrugas de los pómulos**
 
-Lo primero que hice fue buscar un mapa que contenga todos los índices de cada uno de los puntos de la malla, encontré el siguiente en el repositorio oficial de [MediaPipe](https://github.com/google/mediapipe/blob/master/mediapipe/modules/face_geometry/data/canonical_face_model_uv_visualization.png)
+Lo primero que hice fue buscar un **mapa** que contenga todos los **índices** de cada uno de los **puntos de la malla**, encontré el siguiente en el repositorio oficial de [MediaPipe](https://github.com/google/mediapipe/blob/master/mediapipe/modules/face_geometry/data/canonical_face_model_uv_visualization.png)
 
 ![](https://github.com/google/mediapipe/blob/master/mediapipe/modules/face_geometry/data/canonical_face_model_uv_visualization.png)
 
-Es un mapa muy denso con los 468 puntos, por lo tanto diseñaré mi propia versión del mapa con los índices esenciales que necesitaremos. Observando las fotos en las que yo mismo tengo puesta la malla, consigo diferenciar cuáles de los puntos del mapa son los que identifican las zonas de la cara buscadas.
+Es un mapa **muy denso** con los **468 puntos**, por lo tanto **diseñaré mi propia versión** del mapa con los índices **esenciales** que necesitaremos. Observando las fotos en las que yo mismo tengo puesta la malla, consigo diferenciar cuáles de los puntos del mapa son los que identifican las zonas de la cara buscadas.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/mapaMediaPipe.png)
 
-Gracias a este nuevo mapa personalizado tendremos a nuestra disposición, de una forma fácil y rápida, cada uno de los índices que necesitaremos. Acabaré probando con un script a dibujar cada uno de esos puntos en sus respectivas coordenadas para comprobar que he hecho bien el mapa.
+Gracias a este **nuevo mapa personalizado** tendremos a nuestra disposición, de una forma **fácil y rápida**, cada uno de los **índices** que necesitaremos. Acabaré probando con un **script** a dibujar cada uno de esos puntos en sus **respectivas coordenadas** para comprobar que he hecho bien el mapa. El script es [testIndexMediapipe.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/expressionRecognition/testIndexMediapipe.py).
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/mapaMediaPipeTest.png)
 
 ### Creación del dataset
+
+El método que estamos siguiendo se basa en usar como **datos de entrenamiento las distancias entre puntos faciales**, por lo tanto debemos crear nuestro propio **dataset** en el que incluyamos dichos datos. Para ello partiremos de un dataset de imagénes con distintas expresiones faciales, este será [The Extended Cohn-Kanade Dataset (CK+)](http://www.jeffcohn.net/wp-content/uploads/2020/02/CVPR2010_CK2.pdf.pdf)[1-2]
+
+***
+
+1: Kanade, T., Cohn, J. F., & Tian, Y. (2000). Comprehensive database for
+facial expression analysis. Proceedings of the Fourth IEEE
+International Conference on Automatic Face and Gesture Recognition
+(FG'00), Grenoble, France, 46-53.
+
+2: Lucey, P., Cohn, J. F., Kanade, T., Saragih, J., Ambadar, Z., &
+Matthews, I. (2010). The Extended Cohn-Kanade Dataset (CK+): A
+complete expression dataset for action unit and emotion-specified
+expression. Proceedings of the Third International Workshop on CVPR
+for Human Communicative Behavior Analysis (CVPR4HB 2010), San
+Francisco, USA, 94-101.
+
+***
+
+Empezaré creando un **mapa visual** como el del apartado anterior en el que representaré las distintas **distancias** que he elegido para entrenar nuestro modelo.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/mapaMediaPipeDistancias.png)
+
+Podemos ver que hemos pasado de tener que calcular **219024 distancias** a calcular **únicamente 32**, esto aumentará notablemente el **rendimiento**.
