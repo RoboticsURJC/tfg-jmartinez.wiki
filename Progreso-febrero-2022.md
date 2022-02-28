@@ -280,3 +280,5 @@ Es un mapa muy denso con los 468 puntos, por lo tanto diseñaré mi propia versi
 Gracias a este nuevo mapa personalizado tendremos a nuestra disposición, de una forma fácil y rápida, cada uno de los índices que necesitaremos. Acabaré probando con un script a dibujar cada uno de esos puntos en sus respectivas coordenadas para comprobar que he hecho bien el mapa.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/mapaMediaPipeTest.png)
+
+### Creación del dataset
