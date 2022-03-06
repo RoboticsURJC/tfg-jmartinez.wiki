@@ -284,26 +284,55 @@ Gracias a este **nuevo mapa personalizado** tendremos a nuestra disposición, de
 
 ### Creación del dataset
 
-El método que estamos siguiendo se basa en usar como **datos de entrenamiento las distancias entre puntos faciales**, por lo tanto debemos crear nuestro propio **dataset** en el que incluyamos dichos datos. Para ello partiremos de un dataset de imagénes con distintas expresiones faciales, este será [The Extended Cohn-Kanade Dataset (CK+)](http://www.jeffcohn.net/wp-content/uploads/2020/02/CVPR2010_CK2.pdf.pdf)[1-2]
+El método que estamos siguiendo se basa en usar como **datos de entrenamiento las distancias entre puntos faciales**, por lo tanto debemos crear nuestro propio **dataset** en el que incluyamos dichos datos. Para ello partiremos de un dataset de imagénes con distintas expresiones faciales, este será [FER-2013](https://www.kaggle.com/msambare/fer2013?select=test).
 
-***
-
-1: Kanade, T., Cohn, J. F., & Tian, Y. (2000). Comprehensive database for
-facial expression analysis. Proceedings of the Fourth IEEE
-International Conference on Automatic Face and Gesture Recognition
-(FG'00), Grenoble, France, 46-53.
-
-2: Lucey, P., Cohn, J. F., Kanade, T., Saragih, J., Ambadar, Z., &
-Matthews, I. (2010). The Extended Cohn-Kanade Dataset (CK+): A
-complete expression dataset for action unit and emotion-specified
-expression. Proceedings of the Third International Workshop on CVPR
-for Human Communicative Behavior Analysis (CVPR4HB 2010), San
-Francisco, USA, 94-101.
-
-***
-
-Empezaré creando un **mapa visual** como el del apartado anterior en el que representaré las distintas **distancias** que he elegido para entrenar nuestro modelo.
+Empezaré creando un **mapa visual** como el del apartado anterior en el que representaré las distintas **distancias** que he elegido para entrenar nuestro modelo. Esto nos facilitará el trabajo al programar el script que genere nuestro dataset.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/mapaMediaPipeDistancias.png)
 
 Podemos ver que hemos pasado de tener que calcular **219024 distancias** a calcular **únicamente 32**, esto aumentará notablemente el **rendimiento**.
+
+Ahora que ya tenía la **idea planteada** me puse manos a la obra con el **script que generá nuestro dataset**, este será [datasetGenerator.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/expressionRecognition/datasetGenerator.py). Lo que realizará será **recorrerse los distintos directorios del dataset** [FER-2013](https://www.kaggle.com/msambare/fer2013?select=test) y **procesar cada una de las imágenes** obteniendo cada una de las **32 distancias** mencionadas anteriormente y **guardándolas** en [dataset.csv](https://github.com/jmvega/tfg-jmartinez/blob/main/src/expressionRecognition/dataset/dataset.csv) con sus respectivas **clases.**
+
+El **formato** del fichero **.csv** será el siguiente:
+```
+distancia1,distancia2,distancia3,...,distancia32,clase
+```
+
+Las **distancias** estarán **ordenadas** de la siguiente manera:
+* **Ceja izquierda:** distancia1 - distancia5
+* **Ceja derecha:** distancia6 - distancia10
+* **Ojo izquierdo:** distancia11 - distancia12
+* **Ojo derecho:** distancia13 - distancia14
+* **Arruga izquierda:** distancia15 - distancia19
+* **Arruga derecha:** distancia20 - distancia24
+* **Boca exterior:** distancia25 - distancia29
+* **Boca interior:** distancia30 - distancia32
+
+Las **clases** estarán **numeradas** de la siguiente manera:
+* **Angry:** 0
+* **Fear:** 1
+* **Happy:** 2
+* **Neutral:** 3
+* **Sad:** 4
+* **Surprise:** 5
+
+**Como último apunte:** para generar [dataset.csv](https://github.com/jmvega/tfg-jmartinez/blob/main/src/expressionRecognition/dataset/dataset.csv) he **procesado las imágenes** de la carpeta **"train"** de [FER-2013](https://www.kaggle.com/msambare/fer2013?select=test) porque he pensado **que con esa cantidad ya sería necesario**, posteriormente ya las dividiré en **"train" y "test"**. Además **no he usado** las imágenes de **"disgust"** porque había **muy pocas** y eso iba a dar **problemas** a la hora de entrenar nuestros modelos.
+
+Nuestro **primer dataset** finalmente entonces estará constituido por **24429 muestras** con **32 características** cada una de ellas y **6 posibles clases** cómo salida.
+```
+             X1        X2        X3        X4  ...       X30       X31       X32    y
+0      0.483621  0.454554  0.415042  0.358517  ...  0.001151  0.001953  0.001074  0.0
+1      0.398594  0.384428  0.355201  0.310171  ...  0.002006  0.001670  0.001179  0.0
+2      0.366459  0.377436  0.372099  0.348960  ...  0.001562  0.001250  0.002051  0.0
+3      0.510924  0.505214  0.479804  0.435491  ...  0.001836  0.001739  0.001730  0.0
+4      0.520141  0.510795  0.482674  0.438302  ...  0.112723  0.139697  0.113980  0.0
+...         ...       ...       ...       ...  ...       ...       ...       ...  ...
+24424  0.620357  0.614406  0.579932  0.517440  ...  0.002563  0.004015  0.003343  5.0
+24425  0.481895  0.471618  0.446489  0.404800  ...  0.049052  0.062796  0.045624  5.0
+24426  0.411678  0.411802  0.392324  0.353545  ...  0.169462  0.219663  0.173645  5.0
+24427  0.539622  0.529736  0.502103  0.457206  ...  0.006736  0.008460  0.006759  5.0
+24428  0.416384  0.411002  0.388876  0.349536  ...  0.132737  0.159057  0.132353  5.0
+
+[24429 rows x 33 columns]
+```
