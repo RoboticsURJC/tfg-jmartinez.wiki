@@ -2,14 +2,14 @@
 
 ## Semana 1 (9/03/2022 - 16/03/2022)
 
-**Objetivo: **mejorar la eficiencia de nuestro entrenamiento y analizar un rostro 3D para comprobar que nuestra hipótesis de distancias se cumple.
+**Objetivo:** mejorar la eficiencia de nuestro entrenamiento y analizar un rostro 3D para comprobar que nuestra hipótesis de distancias se cumple.
 
 ### Mejoras en el proceso del entrenamiento
 
 En este apartado llevaremos a cabo **posibles mejoras** en el proceso de **entrenamiento**, con el objetivo principal de **mejorar el porcentaje de acierto** que actualmente el mejor resultado es **48%.**
 
 #### Mejora 1 (uso de distancias 3D en vez de 2D)
-En la última prueba, para calcular las distancias, únicamente estábamos usando las variables (x, y) de cada uno de los puntos elegidos. En cambio, MediaPipe además es capaz de predecir la profundidad de los puntos de la malla obteniendo así coordenadas 3D (x, y, z). La coordenada z representa la profundidad siendo el origen el centro de la cabeza.
+En la última prueba, para calcular las distancias, únicamente estábamos usando las **variables (x, y)** de cada uno de los puntos elegidos. En cambio, MediaPipe además es capaz de predecir la **profundidad** de los puntos de la malla obteniendo así **coordenadas 3D (x, y, z).** La coordenada z representa la profundidad siendo el origen el centro de la cabeza.
 
 ```
 # Matriz de confusión
@@ -33,4 +33,4 @@ En la última prueba, para calcular las distancias, únicamente estábamos usand
    macro avg       0.43      0.40      0.36      4886
 weighted avg       0.44      0.45      0.39      4886
 ```
-Sorprendentemente los resultados han sido todavía peores y he llegado a la conclusión de que es culpa del dataset de imágenes, así que la siguiente mejora será cambiar de imágenes al crear nuestro dataset de distancias.
+**Sorprendentemente** los resultados han sido todavía **peores** y he llegado a la conclusión de que **es culpa del dataset de imágenes**, así que la siguiente mejora será cambiar de imágenes al crear nuestro dataset de distancias.
