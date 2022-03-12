@@ -336,3 +336,36 @@ Nuestro **primer dataset** finalmente entonces estará constituido por **24429 m
 
 [24429 rows x 33 columns]
 ```
+
+### Primer entrenamiento
+Una vez creado nuestro **dataset** ya estamos listos para hacer nuestros **primeros entrenamientos**, en esta primera aproximación he usado las siguientes **herramientas:**
+
+* **Librería de Python:** sklearn
+* **Método de aprendizaje automático:** SVM (kernel rbf)
+
+El **script** en el que llevo a cabo el **entrenamiento** es [train.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/expressionRecognition/train.py). El dataset lo divido en: **80% datos para entrenamiento**, **20% para datos de test**.
+
+#### Resultados
+```
+# Matriz de confusión
+[[ 92  14 148 284  85  45]
+ [ 37  39 106 260 116 114]
+ [ 18  15 938 225  73  37]
+ [ 13  21  69 662  87  24]
+ [ 15  19 119 371 245  22]
+ [ 20  16  54 108  20 355]]
+
+precision    recall  f1-score   support
+
+           0       0.47      0.14      0.21       668
+           1       0.31      0.06      0.10       672
+           2       0.65      0.72      0.68      1306
+           3       0.35      0.76      0.48       876
+           4       0.39      0.31      0.35       791
+           5       0.59      0.62      0.61       573
+
+    accuracy                           0.48      4886
+   macro avg       0.46      0.43      0.40      4886
+weighted avg       0.48      0.48      0.44      4886
+```
+Podemos observar que hemos tenido unos resultados **bastante malos** (accuracy = 48%), a partir de ahora deberemos pensar en **soluciones** para mejorar el **porcentaje de acierto.**
