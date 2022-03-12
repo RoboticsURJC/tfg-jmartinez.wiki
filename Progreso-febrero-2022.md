@@ -22,6 +22,8 @@
 [**SEMANA 4 (23/02/2022 - 3/03/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#semana-4-23022022---3032022)
 * [Estudio de los rasgos faciales principales en una expresión](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#estudio-de-los-rasgos-faciales-principales-en-una-expresi%C3%B3n)
 * [Creación del dataset](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#creaci%C3%B3n-del-dataset)
+* [Primer entrenamiento](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#primer-entrenamiento)
+    * [Resultados](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#resultados)
 
 ## Semana 1 y 2 (2/02/2022 - 16/02/2022)
 
