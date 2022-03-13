@@ -78,8 +78,8 @@ Indagando más en este mundo encontré un **script de Python** que se podía usa
 
 #### Control de un personaje 3D usando MediaPipe
 
-Fuente: https://github.com/AlexanderNT24/Control-De-Un-Personaje-3D-Usando-MediaPipe
-Proyecto para **controlar un personaje 3D** mediante **expresiones faciales** usando el cálculo de distancias entre distintos puntos de la malla de Mediapipe.  
+Fuente: https://github.com/AlexanderNT24/Control-De-Un-Personaje-3D-Usando-MediaPipe  
+Proyecto para **controlar un personaje 3D** mediante **expresiones faciales** usando el cálculo de distancias entre distintos puntos de la malla de Mediapipe.
 
 ![](https://github.com/AlexanderNT24/Control-De-Un-Personaje-3D-Usando-MediaPipe/blob/master/Imagenes/ProyectoImagenes/OjosCerrados.jpg)
 
@@ -87,7 +87,7 @@ Proyecto para **controlar un personaje 3D** mediante **expresiones faciales** us
 
 #### Detección de emociones basado en malla facial MediaPipe
 
-Fuente: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828335/
+Fuente: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828335/  
 Proyecto interesante en el que al igual que nosotros, **entrenan un modelo de aprendizaje automático para detectar emociones.** Ellos en vez de usar las distancias entre puntos están creando una malla (partiendo de MediaPipe) a la que llaman **"emotion face mesh"** la cual se usará de la siguiente manera.
 
 > The mesh yields 27 vertices and 38 edges. Deformation of emotion face mesh measured by the deviation of angles between edges reflects facial muscle contraction and relaxation, which will be used to identify facial emotions.
