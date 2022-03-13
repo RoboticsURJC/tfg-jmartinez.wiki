@@ -1,5 +1,13 @@
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/portada.png)
 
+## Índice
+[**Semana 1 (9/03/2022 - 16/03/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#semana-1-9032022---16032022)
+* [Mejoras en el proceso del entrenamiento](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejoras-en-el-proceso-del-entrenamiento)
+     * [Mejora 1 (uso de distancias 3D en vez de 2D)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejora-1-uso-de-distancias-3d-en-vez-de-2d)
+     * [Mejora 2 (cambio de dataset)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejora-2-cambio-de-dataset)
+* [Proyectos de interés](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#proyectos-de-inter%C3%A9s)
+     * [Análisis de las expresiones con modelos 3D](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#an%C3%A1lisis-de-las-expresiones-con-modelos-3d)
+
 ## Semana 1 (9/03/2022 - 16/03/2022)
 
 **Objetivo:** mejorar la eficiencia de nuestro entrenamiento y analizar un rostro 3D para comprobar que nuestra hipótesis de distancias se cumple.
