@@ -61,3 +61,9 @@ Llegados a este paso quería poder **cambiar las expressiones** de ese modelo, e
 Esta aplicación te permite **animar personajes de Unreal Engine** en tiempo real, pero además te permite realizar **grabaciones** directamente desde el IPad y guardar los datos en **un fichero csv.** Este fichero lo he podido cargar en **Blender** y de esta manera **animar mi modelo 3D con mis propias expresiones.**
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/myFaceAnimation.gif)
+
+* **MediaPipe en Blender**
+
+Indagando más en este mundo encontré un **script de Python** que se podía usar en **Blender** para **visualizar en tiempo real la malla facial de MediaPipe** que justo estamos usando en este proyecto. Este script es [PosePipe.py](https://github.com/SpectralVectors/PosePipe/blob/main/PosePipe.py) de [SpectralVector/PosePipe](https://github.com/SpectralVectors/PosePipe.)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/mediapipeBlender.gif)
