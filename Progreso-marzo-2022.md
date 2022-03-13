@@ -75,3 +75,21 @@ Esta aplicación te permite **animar personajes de Unreal Engine** en tiempo rea
 Indagando más en este mundo encontré un **script de Python** que se podía usar en **Blender** para **visualizar en tiempo real la malla facial de MediaPipe** que justo estamos usando en este proyecto. Este script es [PosePipe.py](https://github.com/SpectralVectors/PosePipe/blob/main/PosePipe.py) de [SpectralVector/PosePipe](https://github.com/SpectralVectors/PosePipe.)
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/mediapipeBlender.gif)
+
+#### Control de un personaje 3D usando MediaPipe
+
+Fuente: https://github.com/AlexanderNT24/Control-De-Un-Personaje-3D-Usando-MediaPipe
+Proyecto para **controlar un personaje 3D** mediante **expresiones faciales** usando el cálculo de distancias entre distintos puntos de la malla de Mediapipe.  
+
+![](https://github.com/AlexanderNT24/Control-De-Un-Personaje-3D-Usando-MediaPipe/blob/master/Imagenes/ProyectoImagenes/OjosCerrados.jpg)
+
+![](https://github.com/AlexanderNT24/Control-De-Un-Personaje-3D-Usando-MediaPipe/blob/master/Imagenes/ProyectoImagenes/Enojo.jpg)
+
+#### Detección de emociones basado en malla facial MediaPipe
+
+Fuente: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828335/
+Proyecto interesante en el que al igual que nosotros, **entrenan un modelo de aprendizaje automático para detectar emociones.** Ellos en vez de usar las distancias entre puntos están creando una malla (partiendo de MediaPipe) a la que llaman **"emotion face mesh"** la cual se usará de la siguiente manera.
+
+> The mesh yields 27 vertices and 38 edges. Deformation of emotion face mesh measured by the deviation of angles between edges reflects facial muscle contraction and relaxation, which will be used to identify facial emotions.
+
+![image](https://user-images.githubusercontent.com/60138801/158072324-acc73c0b-26ee-4f21-b57f-1724018ab7ca.png)
