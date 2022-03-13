@@ -34,3 +34,29 @@ En la última prueba, para calcular las distancias, únicamente estábamos usand
 weighted avg       0.44      0.45      0.39      4886
 ```
 **Sorprendentemente** los resultados han sido todavía **peores** y he llegado a la conclusión de que **es culpa del dataset de imágenes**, así que la siguiente mejora será cambiar de imágenes al crear nuestro dataset de distancias.
+
+#### Mejora 2 (cambio de dataset)
+Próximamente...
+
+### Proyectos de interés
+Durante esta semana he encontrado varios proyectos que podrían ser de interés para el desarrollo del TFG.
+
+#### Análisis de las expresiones con modelos 3D
+Como hemos dicho anteriormente, MediaPipe es capaz de generar una malla 3D que cubra nuestra cara ofreciéndonos distintos puntos faciales con profundidad. Sabiendo esto sería interesante analizar en 3D distintas expresiones faciales de cara a realizar nuestro entrenamiento de la manera más precisa posible.
+
+* **Face Builder + Live Link Face**  
+Tras estar investigando descubrí que hay disponible un Add-On ([FaceBuilder](https://keentools.io/download/facebuilder-for-blender)) para Blender que permite crear un modelo en 3D de tu cara usando fotos realizadas desde distintos ángulos. Únicamente tienes que ajustar la malla que proporciona el plugin en cada una de las fotos.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/faceBuilder.png)
+
+Tras realizar este proceso, el plugin procesa automáticamente las mallas y crea un modelo en 3D con la forma de tu cabeza.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/faceBuilder2.png)
+
+Llegados a este paso quería poder cambiar las expressiones de ese modelo, en principio la idea más fácil era usar las herramientas de deformación pero de esa manera no conseguía un resultado nada preciso y deformaba mucho el rostro. Buscando una manera de poder animar la cara de manera automática con algún otro puglin me encontré con la aplicación [Live Link Face](https://apps.apple.com/us/app/live-link-face/id1495370836?platform=ipad) para IPhone y IPad que dispongan de cámaras de profundidad.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/LiveLinkFace.png)
+
+Esta aplicación te permite animar personajes de Unreal Engine en tiempo real, pero además te permite realizar grabaciones directamente desde el IPad y guardar los datos en un fichero csv. Este fichero lo he podido cargar en blender y de esta manera animar mi modelo 3D con mis propias expresiones.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/myFaceAnimation.gif)
