@@ -7,6 +7,8 @@
      * [Mejora 2 (cambio de dataset)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejora-2-cambio-de-dataset)
 * [Proyectos de interés](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#proyectos-de-inter%C3%A9s)
      * [Análisis de las expresiones con modelos 3D](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#an%C3%A1lisis-de-las-expresiones-con-modelos-3d)
+     * [Control de un personaje 3D usando MediaPipe](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#control-de-un-personaje-3d-usando-mediapipe)
+     * [Detección de emociones basado en malla facial MediaPipe](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#detecci%C3%B3n-de-emociones-basado-en-malla-facial-mediapipe)
 
 ## Semana 1 (9/03/2022 - 16/03/2022)
 
