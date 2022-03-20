@@ -95,3 +95,25 @@ Proyecto interesante en el que al igual que nosotros, **entrenan un modelo de ap
 > The mesh yields 27 vertices and 38 edges. Deformation of emotion face mesh measured by the deviation of angles between edges reflects facial muscle contraction and relaxation, which will be used to identify facial emotions.
 
 ![image](https://user-images.githubusercontent.com/60138801/158072324-acc73c0b-26ee-4f21-b57f-1724018ab7ca.png)
+
+## Semana 2 (16/03/2022 - 23/03/2022)
+
+### Definición de los parámetros de rendimiento de un modelo de clasificación
+
+Algo que tendría que haber hecho desde hace tiempo es informarme del **significado** de cada uno de los **parámetros** que nos reportan el **rendimiento** de nuestro modelo: **confusion matrix, precision, recall, f1-score, accuracy**
+
+En este apartado explicaré en que consiste cada uno de ellos para así estudiar los resultados de los modelos de manera más precisa:
+
+* **Confusion Matrix:** matriz en la que se enfrentan los datos reales con las predicciones.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/confusionMatrixExample.png)
+
+Por ejemplo en la tabla anterior hay 16 personas que están felices de verdad y de esas 16 el modelo ha dicho que 12 están felices, 3 tristes y 1 sorprendida. Viendo la matriz podemos ver que la clase Triste estaría obteniendo los peores resultados.
+
+* **Precision:** de las predicciones que ha hecho indica que porcentaje de ellas son realmente correctas.
+
+* **Recall:** de los datos reales indica que porcentaje están bien predichos.
+
+* **F1-Score:** la media ponderada entre Precision y Recall, es útil cuando tratamos con datos equilibrados (osea la misma cantidad de datos para todas las clases)
+
+* **Accuracy:** la suma de los aciertos entre el número total de muestras, osea el porcentaje de acierto. Pero esto sólo es fiable cuando poseemos datos equilibrados.
