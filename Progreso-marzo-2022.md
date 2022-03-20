@@ -117,3 +117,5 @@ Por ejemplo en la tabla anterior hay 16 personas que están felices de verdad y 
 * **F1-Score:** la media ponderada entre Precision y Recall, es útil cuando tratamos con datos equilibrados (osea la misma cantidad de datos para todas las clases)
 
 * **Accuracy:** la suma de los aciertos entre el número total de muestras, osea el porcentaje de acierto. Pero esto sólo es fiable cuando poseemos datos equilibrados.
+
+Más información [aquí](https://medium.com/@kennymiyasato/classification-report-precision-recall-f1-score-accuracy-16a245a437a5).
