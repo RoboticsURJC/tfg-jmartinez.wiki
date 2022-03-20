@@ -10,6 +10,9 @@
      * [Control de un personaje 3D usando MediaPipe](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#control-de-un-personaje-3d-usando-mediapipe)
      * [Detección de emociones basado en malla facial MediaPipe](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#detecci%C3%B3n-de-emociones-basado-en-malla-facial-mediapipe)
 
+[**SEMANA 2 (16/03/2022 - 23/03/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#semana-2-16032022---23032022)
+* **[Definición de los parámetros de rendimiento de un modelo de clasificación](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#definici%C3%B3n-de-los-par%C3%A1metros-de-rendimiento-de-un-modelo-de-clasificaci%C3%B3n)**
+
 ## Semana 1 (9/03/2022 - 16/03/2022)
 
 **Objetivo:** mejorar la eficiencia de nuestro entrenamiento y analizar un rostro 3D para comprobar que nuestra hipótesis de distancias se cumple.
