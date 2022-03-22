@@ -4,7 +4,6 @@
 [**SEMANA 1 (9/03/2022 - 16/03/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#semana-1-9032022---16032022)
 * [Mejoras en el proceso del entrenamiento](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejoras-en-el-proceso-del-entrenamiento)
      * [Mejora 1 (uso de distancias 3D en vez de 2D)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejora-1-uso-de-distancias-3d-en-vez-de-2d)
-     * [Mejora 2 (cambio de dataset)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejora-2-cambio-de-dataset)
 * [Proyectos de interés](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#proyectos-de-inter%C3%A9s)
      * [Análisis de las expresiones con modelos 3D](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#an%C3%A1lisis-de-las-expresiones-con-modelos-3d)
      * [Control de un personaje 3D usando MediaPipe](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#control-de-un-personaje-3d-usando-mediapipe)
@@ -47,9 +46,6 @@ En la última prueba, para calcular las distancias, únicamente estábamos usand
 weighted avg       0.44      0.45      0.39      4886
 ```
 **Sorprendentemente** los resultados han sido todavía **peores** y he llegado a la conclusión de que **es culpa del dataset de imágenes**, así que la siguiente mejora será cambiar de imágenes al crear nuestro dataset de distancias.
-
-#### Mejora 2 (cambio de dataset)
-Próximamente...
 
 ### Proyectos de interés
 Durante esta semana he encontrado varios proyectos que podrían ser de interés para el desarrollo del TFG.
@@ -122,3 +118,46 @@ Por ejemplo en la tabla anterior hay 16 personas que están felices de verdad y 
 * **Accuracy:** la suma de los aciertos entre el número total de muestras, osea el porcentaje de acierto. Pero esto sólo es fiable cuando poseemos datos equilibrados.
 
 Más información [aquí](https://medium.com/@kennymiyasato/classification-report-precision-recall-f1-score-accuracy-16a245a437a5).
+
+### Mejoras en el proceso de entrenamiento
+
+#### Mejora 2 (cambio de dataset)
+
+Seguimos con el apartado de mejoras en el proceso de entrenamiento que habíamos dejado aparcado [aquí](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejora-1-uso-de-distancias-3d-en-vez-de-2d). En este caso realizaré el entrenamiento con un nuevo dataset más acorde a nuestras necesidades que el anterior. 
+
+El dataset es **The Extended Cohn-Kanade Dataset (CK+)**[1][2]
+
+***
+[1] Kanade, T., Cohn, J. F., & Tian, Y. (2000). Comprehensive database for facial
+expression analysis. Proceedings of the Fourth IEEE International Conference
+on Automatic Face and Gesture Recognition (FG'00), Grenoble, France, 46-53.
+
+[2] Lucey, P., Cohn, J. F., Kanade, T., Saragih, J., Ambadar, Z., & Matthews, I.
+(2010). The Extended Cohn-Kanade Dataset (CK+): A complete expression
+dataset for action unit and emotion-specified expression. Proceedings of the
+Third International Workshop on CVPR for Human Communicative Behavior
+Analysis (CVPR4HB 2010), San Francisco, USA, 94-101.
+***
+
+Los resultados usando el dataset de distancias 3D son los siguientes.
+
+```
+# Matriz de confusión
+[[ 1  5  0  0]
+ [ 0  9  1  0]
+ [ 0  2 17  0]
+ [ 0  0  0 17]]
+
+              precision    recall  f1-score   support
+
+           1       1.00      0.17      0.29         6
+           3       0.56      0.90      0.69        10
+           5       0.94      0.89      0.92        19
+           7       1.00      1.00      1.00        17
+
+    accuracy                           0.85        52
+   macro avg       0.88      0.74      0.72        52
+weighted avg       0.90      0.85      0.83        52
+```
+
+Tenemos un porcentaje de acierto del 85%, pero al no tener la misma cantidad de datos para todas las clases no debemos fiarnos de ese dato. Mirando las demás columnas podemos observar que para la clase 5 y 7 los resultados son muy buenos, para la clase 3 son decentes (tirando a malos) y para la clase 1 son muy malos.
