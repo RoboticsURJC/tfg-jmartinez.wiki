@@ -125,7 +125,7 @@ Más información [aquí](https://medium.com/@kennymiyasato/classification-repor
 
 #### Mejora 2 (cambio de dataset)
 
-Seguimos con el apartado de mejoras en el proceso de entrenamiento que habíamos dejado aparcado [aquí](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejora-1-uso-de-distancias-3d-en-vez-de-2d). En este caso realizaré el entrenamiento con un nuevo dataset más acorde a nuestras necesidades que el anterior. 
+Seguimos con el apartado de **mejoras** en el proceso de entrenamiento que habíamos dejado aparcado [aquí](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejora-1-uso-de-distancias-3d-en-vez-de-2d). En este caso realizaré el entrenamiento con un **nuevo dataset de imágenes** más acorde a nuestras necesidades que el anterior.
 
 El dataset es **The Extended Cohn-Kanade Dataset (CK+)**[1][2]
 
@@ -141,7 +141,21 @@ Third International Workshop on CVPR for Human Communicative Behavior
 Analysis (CVPR4HB 2010), San Francisco, USA, 94-101.
 ***
 
-Los resultados usando el dataset de distancias 3D son los siguientes.
+Los tipos de **emociones generales** disponibles en dicho dataset son:
+* **Clase 1**: anger
+* **Clase 2**: contempt
+* **Clase 3**: disgust
+* **Clase 4**: fear
+* **Clase 5**: happy
+* **Clase 6**: sadness
+* **Clase 7**: surprise
+
+Generando un **dataset de distancias 3D** para todas esas clases los resultados fueron los siguientes.
+
+PONER RESULTADOS
+
+Con la **estrategia actual** el modelo es **incapaz** de hacer predicciones correctamente para las clases **2, 4 y 6**.
+Probando a generar un **nuevo dataset** (igual que el anterior) sin dichas clases, los resultados del entrenamiento son los siguientes.
 
 ```
 # Matriz de confusión
@@ -162,4 +176,4 @@ Los resultados usando el dataset de distancias 3D son los siguientes.
 weighted avg       0.90      0.85      0.83        52
 ```
 
-Tenemos un porcentaje de acierto del 85%, pero al no tener la misma cantidad de datos para todas las clases no debemos fiarnos de ese dato. Mirando las demás columnas podemos observar que para la clase 5 y 7 los resultados son muy buenos, para la clase 3 son decentes (tirando a malos) y para la clase 1 son muy malos.
+Tenemos un **porcentaje de acierto del 85%**, pero al no tener la misma cantidad de datos para todas las clases **no debemos fiarnos** de ese dato. Mirando las demás columnas podemos observar que para la **clase 5 y 7 los resultados son muy buenos**, para la **clase 3 son decentes (tirando a malos)** y para la **clase 1 son muy malos.**
