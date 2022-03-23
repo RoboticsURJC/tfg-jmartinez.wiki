@@ -178,17 +178,18 @@ weighted avg       0.90      0.85      0.83        52
 
 Tenemos un **porcentaje de acierto del 85%**, pero al no tener la misma cantidad de datos para todas las clases **no debemos fiarnos** de ese dato. Mirando las demás columnas podemos observar que para la **clase 5 y 7 los resultados son muy buenos**, para la **clase 3 son decentes (tirando a malos)** y para la **clase 1 son muy malos.**
 
-### Nuevo método de abordar el entrenamiento (ángulos)
+### Nuevo método para abordar el entrenamiento (ángulos)
 
-En este apartado iniciaré una nueva estrategia para abordar nuestro problema. Hasta ahora estábamos usando distancias para entrenar nuestro modelo, pues la nueva estrategia será usar ángulos.
+En este apartado iniciaré una **nueva estrategia** para abordar **nuestro problema**. Hasta ahora estábamos usando **distancias** para entrenar nuestro modelo, pues la nueva estrategia será usar **ángulos**.
 
-Esta idea es propuesta en [esta](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828335/) investigación y como primer acercamiento lo que haré será replicar lo mismo que han hecho ellos.
+Esta idea es propuesta en [esta](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828335/) investigación y como primer acercamiento lo que haré será **replicar** lo mismo que han hecho ellos.
 
 #### Construcción de una "Emotional Mesh"
 
-Empezaré explicando qué es el Facial Action Coding System (FACS), este se utiliza para denominar movimientos faciales humanos. El movimiento de cada músculo facial se puede codificar con lo que se conoce como AUs (Action Units), estas son independientes de cualquier interpretación.
+Empezaré explicando qué es el **Facial Action Coding System (FACS)**, este se utiliza para denominar **movimientos faciales humanos**. El **movimiento de uno o más músculos faciales** se puede codificar con lo que se conoce como **AUs (Action Units)**, estas son **independientes** de cualquier interpretación.
 
 |AU|FACS name|
+|--|--|
 |1|Inner brow raiser|
 |2|Outer brow raiser|
 |4|Brow lowerer|
@@ -219,3 +220,21 @@ Empezaré explicando qué es el Facial Action Coding System (FACS), este se util
 |29|Jaw thrust|
 |30|Jaw sideways|
 |31|Jaw clencher|
+
+Por otro lado **EMFACS** se basa en estudiar la **combinación de esas AUs** que expresan **emociones simples**.
+
+|Emotion|AU|
+|--|--|
+|Felicidad|6+12
+|Tristeza|1+4+15
+|Sorpresa|1+2+5+26
+|Miedo|1+2+4+5+7+20+26
+|Coraje|4+5+7+23
+|Disgusto|9+15+16
+|Desprecio|12+14
+
+Sabiendo esto, en el estudio citado al comienzo de este apartado, crean una **malla facial** basándose en el **movimiento** de dichos **músculos faciales**. Dicho en otras palabras, eligen **los puntos de la cara más representativos** atendiendo a lo que dice **FACS** y las **AUs**. Una vez tienen dichos puntos los unen y obtienen una malla como la que podéis ver a continuación. Esta malla es la que denominan "Emotional Mesh".
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/emotionMesh.png)
+
+De esa malla **extraerán algunos ángulos** y serán esos los que utilicen como **datos de entrenamiento.**
