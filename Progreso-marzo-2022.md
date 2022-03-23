@@ -13,6 +13,8 @@
 * [Definición de los parámetros de rendimiento de un modelo de clasificación](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#definici%C3%B3n-de-los-par%C3%A1metros-de-rendimiento-de-un-modelo-de-clasificaci%C3%B3n)
 * [Mejoras en el proceso del entrenamiento](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejoras-en-el-proceso-de-entrenamiento)
      * [Mejora 2 (cambio de dataset)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejora-2-cambio-de-dataset)
+* [Nuevo método para abordar el entrenamiento (ángulos)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#nuevo-m%C3%A9todo-para-abordar-el-entrenamiento-%C3%A1ngulos)
+    * [Construcción de una "Emotional Mesh"](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#construcci%C3%B3n-de-una-emotional-mesh)
 
 ## Semana 1 (9/03/2022 - 16/03/2022)
 
