@@ -177,3 +177,45 @@ weighted avg       0.90      0.85      0.83        52
 ```
 
 Tenemos un **porcentaje de acierto del 85%**, pero al no tener la misma cantidad de datos para todas las clases **no debemos fiarnos** de ese dato. Mirando las demás columnas podemos observar que para la **clase 5 y 7 los resultados son muy buenos**, para la **clase 3 son decentes (tirando a malos)** y para la **clase 1 son muy malos.**
+
+### Nuevo método de abordar el entrenamiento (ángulos)
+
+En este apartado iniciaré una nueva estrategia para abordar nuestro problema. Hasta ahora estábamos usando distancias para entrenar nuestro modelo, pues la nueva estrategia será usar ángulos.
+
+Esta idea es propuesta en [esta](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828335/) investigación y como primer acercamiento lo que haré será replicar lo mismo que han hecho ellos.
+
+#### Construcción de una "Emotional Mesh"
+
+Empezaré explicando qué es el Facial Action Coding System (FACS), este se utiliza para denominar movimientos faciales humanos. El movimiento de cada músculo facial se puede codificar con lo que se conoce como AUs (Action Units), estas son independientes de cualquier interpretación.
+
+|AU|FACS name|
+|1|Inner brow raiser|
+|2|Outer brow raiser|
+|4|Brow lowerer|
+|5|Upper lid raiser|
+|6|Cheek raiser|
+|7|Lid tightener|
+|8|Lips toward each other|
+|9|Nose wrinkler|
+|10|Upper lip raiser|
+|11|Nasolabial deepener|
+|12|Lip corner puller|
+|13|Sharp lip puller|
+|14|Dimpler|
+|15|Lip corner depressor|
+|16|Lower lip depressor|
+|17|Chin raiser|
+|18|Lip pucker|
+|19|Tongue show|
+|20|Lip stretcher|
+|21|Neck tightener|
+|22|Lip funneler|
+|23|Lip tightener|
+|24|Lip pressor|
+|25|Lips part|
+|26|Jaw drop|
+|27|Mouth stretch|
+|28|Lip suck|
+|29|Jaw thrust|
+|30|Jaw sideways|
+|31|Jaw clencher|
