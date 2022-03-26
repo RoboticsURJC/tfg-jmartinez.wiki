@@ -154,7 +154,30 @@ Los tipos de **emociones generales** disponibles en dicho dataset son:
 
 Generando un **dataset de distancias 3D** para todas esas clases los resultados fueron los siguientes.
 
-PONER RESULTADOS
+```
+# Matriz de confusión
+[[ 3  0  5  0  0  0  0]
+ [ 3  0  2  0  0  0  0]
+ [ 0  0 11  0  2  0  0]
+ [ 0  0  1  0  3  2  1]
+ [ 0  0  0  0 12  0  0]
+ [ 1  0  6  0  0  0  0]
+ [ 0  0  1  0  0  0 13]]
+
+precision    recall  f1-score   support
+
+           1       0.43      0.38      0.40         8
+           2       0.00      0.00      0.00         5
+           3       0.42      0.85      0.56        13
+           4       0.00      0.00      0.00         7
+           5       0.71      1.00      0.83        12
+           6       0.00      0.00      0.00         7
+           7       0.93      0.93      0.93        14
+
+    accuracy                           0.59        66
+   macro avg       0.36      0.45      0.39        66
+weighted avg       0.46      0.59      0.51        66
+```
 
 Con la **estrategia actual** el modelo es **incapaz** de hacer predicciones correctamente para las clases **2, 4 y 6**.
 Probando a generar un **nuevo dataset** (igual que el anterior) sin dichas clases, los resultados del entrenamiento son los siguientes.
