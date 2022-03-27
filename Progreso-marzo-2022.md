@@ -263,3 +263,30 @@ Sabiendo esto, en el estudio citado al comienzo de este apartado, crean una **ma
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/emotionMesh.png)
 
 De esa malla **extraerán algunos ángulos** y serán esos los que utilicen como **datos de entrenamiento.**
+
+Estos son los **resultados** que he conseguido siguiendo sus mismos pasos, **nada comparable con lo suyo...** Aunque por lo menos ya hemos conseguido predecir más o menos bien **todas las clases (desde la 1 a la 7).**
+
+```
+# Matriz de confusión
+[[ 5  1  1  0  0  1  0]
+ [ 1  3  0  0  1  0  0]
+ [ 1  0 10  2  0  0  0]
+ [ 0  1  1  5  0  0  0]
+ [ 0  0  0  1 11  0  0]
+ [ 1  1  0  0  0  5  0]
+ [ 0  1  0  0  0  0 13]]
+
+precision    recall  f1-score   support
+
+           1       0.62      0.62      0.62         8
+           2       0.43      0.60      0.50         5
+           3       0.83      0.77      0.80        13
+           4       0.62      0.71      0.67         7
+           5       0.92      0.92      0.92        12
+           6       0.83      0.71      0.77         7
+           7       1.00      0.93      0.96        14
+
+    accuracy                           0.79        66
+   macro avg       0.75      0.75      0.75        66
+weighted avg       0.81      0.79      0.79        66
+```
