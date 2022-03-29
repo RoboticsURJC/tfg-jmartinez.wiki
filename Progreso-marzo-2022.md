@@ -300,7 +300,7 @@ Yo propongo estudiar si realmente dichos ángulos son los que **más representan
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/emotionMeshAllAngles.png)
 
-Para estudiar cuáles de ellos son los **más influyentes** calcularemos la **variación** que existe desde una pose **neutral** de un sujeto hasta la **máxima expresión de cada emoción.** Esto lo realizaremos **para cada imagen** del dataset y finalmente haremos la **media** de cada emoción para obtener los siguientes resultados.
+Para estudiar cuáles de ellos son los **más influyentes** calcularemos la **variación** que existe en los ángulos desde una pose **neutral** de un sujeto hasta la **máxima expresión de cada emoción.** Esto lo realizaremos **para cada imagen** del dataset y finalmente haremos la **media** de cada uno de los ángulos en cada emoción para obtener los siguientes resultados.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/angerDifference.png)
 
@@ -355,3 +355,25 @@ Los **resultados entrenando** con dichos ángulos son los siguientes:
 weighted avg       0.81      0.80      0.81        66
 ```
 Aunque el **accuracy sea muy similar** al último entrenamiento con los otros ángulos, el **f1-score de cada una de las clases** es **bastante superior** por lo tanto hemos conseguido un **mejor rendimiento real.**
+
+#### Elección de los ángulos de entrenamiento (estudio 2)
+
+En este segundo estudio **(partiendo de los ángulos obtenidos en el apartado anterior)** comprobaremos si existe una real **asimetría** en alguna de las emociones. Para ello calcularemos la **variación** que hay entre los ángulos del **lado izquierdo** y del **lado derecho.** Al igual que en el apartado anterior calcularemos la **media para cada uno de los ángulos en cada emoción.**
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/emotionMeshLeftRight.png)
+
+El estudio arroja los siguientes datos.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/angerLeftRight.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/contemptLeftRight.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/disgustLeftRight.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/fearLeftRight.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/happyLeftRight.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/sadnessLeftRight.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/surpriseLeftRight.png)
