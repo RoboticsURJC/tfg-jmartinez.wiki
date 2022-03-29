@@ -15,6 +15,7 @@
      * [Mejora 2 (cambio de dataset)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#mejora-2-cambio-de-dataset)
 * [Nuevo método para abordar el entrenamiento (ángulos)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#nuevo-m%C3%A9todo-para-abordar-el-entrenamiento-%C3%A1ngulos)
     * [Construcción de una "Emotional Mesh"](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#construcci%C3%B3n-de-una-emotional-mesh)
+    * [Elección de los ángulos de entrenamiento (estudio 1)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022#elecci%C3%B3n-de-los-%C3%A1ngulos-de-entrenamiento-estudio-1)
 
 ## Semana 1 (9/03/2022 - 16/03/2022)
 
