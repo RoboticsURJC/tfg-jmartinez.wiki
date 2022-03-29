@@ -290,3 +290,67 @@ precision    recall  f1-score   support
    macro avg       0.75      0.75      0.75        66
 weighted avg       0.81      0.79      0.79        66
 ```
+
+#### Elección de los ángulos de entrenamiento (estudio 1)
+
+Como hemos visto anteriormente, el estudio ha elegido los **ángulos** que indico en el **mapa del apartado anterior**. Ellos han llegado a la conclusión de que dichos ángulos son los que **mejor representan geométricamente cada emoción simple**, además nombran que al ser únicamente **10** pues el entrenamiento y desempeño del modelo será mucho más **rápido**.
+
+Yo propongo estudiar si realmente dichos ángulos son los que **más representan **las emociones del dataset que estamos usando. Para ello en primer lugar partiremos de **un mapa con todos y cada uno de los ángulos de la "Emotional Mesh".** Únicamente usaremos los de un lado de la cara porque en este primer estudio daremos por hecho que todas las emociones son **simétricas.**
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/emotionMeshAllAngles.png)
+
+Para estudiar cuáles de ellos son los **más influyentes** calcularemos la **variación** que existe desde una pose **neutral** de un sujeto hasta la **máxima expresión de cada emoción.** Esto lo realizaremos **para cada imagen** del dataset y finalmente haremos la **media** de cada emoción para obtener los siguientes resultados.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/angerDifference.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/contemptDifference.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/disgustDifference.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/fearDifference.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/happyDifference.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/sadnessDifference.png)
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/surpriseDifference.png)
+
+Una vez tengamos todos los datos lo siguiente es elegir los **5 ángulos más influyentes en cada expresión:**
+* **Anger:** 2, 12, 1, 16, 15
+* **Contempt:** 2, 1, 4, 0, 19
+* **Disgust:** 12, 16, 2, 15, 1
+* **Fear:** 2, 4, 6, 1, 14
+* **Happy:** 4, 2, 18, 12, 8
+* **Sadness:** 2, 1, 12, 16, 14
+* **Surprise:** 1, 2, 0, 4, 19
+
+**Combinándolos** todos obtenemos que finalmente los **ángulos que más varían** son: **2, 12, 1, 16, 15, 4, 6, 14, 18, 8, 0, 19**
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/marzo2022/emotionMeshChosenAngles.png)
+
+Los **resultados entrenando** con dichos ángulos son los siguientes:
+```
+# Matriz de confusión
+[[ 5  0  1  0  0  2  0]
+ [ 1  3  0  0  1  0  0]
+ [ 2  0 11  0  0  0  0]
+ [ 0  0  0  6  0  1  0]
+ [ 0  0  0  2 10  0  0]
+ [ 0  1  1  0  0  5  0]
+ [ 0  1  0  0  0  0 13]]
+
+              precision    recall  f1-score   support
+
+           1       0.62      0.62      0.62         8
+           2       0.60      0.60      0.60         5
+           3       0.85      0.85      0.85        13
+           4       0.75      0.86      0.80         7
+           5       0.91      0.83      0.87        12
+           6       0.62      0.71      0.67         7
+           7       1.00      0.93      0.96        14
+
+    accuracy                           0.80        66
+   macro avg       0.77      0.77      0.77        66
+weighted avg       0.81      0.80      0.81        66
+```
+Aunque el **accuracy sea muy similar** al último entrenamiento con los otros ángulos, el **f1-score de cada una de las clases** es **bastante superior** por lo tanto hemos conseguido un **mejor rendimiento real.**
