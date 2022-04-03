@@ -98,5 +98,3 @@ Y a continuación podemos ver una comparación del rendimiento en fps obtenido u
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/SVM-PCA-FPS.png)
 
 No se puede ver una diferencia razonable entre las tres comparativas, donde fps_1.csv es el primer test, fps_2.csv es el segundo y fps_3.csv es el tercero.
-
-#### Demo en tiempo real
