@@ -1,3 +1,5 @@
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/portada.png)
+
 ## Semana 1 (23/03/2022 - 6/04/2022)
 
 ### Análisis del modelo de SVM+PCA en la Raspberry Pi 4
