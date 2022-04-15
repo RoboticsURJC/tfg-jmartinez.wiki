@@ -116,135 +116,132 @@ weighted avg       0.95      0.94      0.94        66
 Training time: 9.979248046875ms
 ```
 
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/SVM_learning_curve_allclasses.png)
+
 ### Análisis del modelo de KNN+PCA en la Raspberry Pi 4
 Los parámetros usados para entrenar el modelo de KNN son:
 ```
-n_neighbors=1
+n_neighbors=3
 p=2
 metric="minkowski"
 ```
-#### Dataset con todos los ángulos de la parte derecha de la cara
-```
-[[ 6  0  0  0  0  2  0]
- [ 1  4  0  0  0  0  0]
- [ 3  0  9  0  0  1  0]
- [ 0  0  0  6  1  0  0]
- [ 0  0  0  1 11  0  0]
- [ 0  0  1  1  0  5  0]
- [ 0  1  0  0  0  0 13]]
-              precision    recall  f1-score   support
-
-           1       0.60      0.75      0.67         8
-           2       0.80      0.80      0.80         5
-           3       0.90      0.69      0.78        13
-           4       0.75      0.86      0.80         7
-           5       0.92      0.92      0.92        12
-           6       0.62      0.71      0.67         7
-           7       1.00      0.93      0.96        14
-
-    accuracy                           0.82        66
-   macro avg       0.80      0.81      0.80        66
-weighted avg       0.84      0.82      0.82        66
-
-Training time: 1.1467933654785156ms
-```
-
 #### Dataset con sólo los ángulos más influyentes de la parte derecha
 ```
-[[ 5  1  0  0  0  2  0]
- [ 1  4  0  0  0  0  0]
- [ 4  0  8  0  0  1  0]
- [ 0  0  0  5  1  1  0]
- [ 0  1  0  1 10  0  0]
- [ 1  0  1  0  0  5  0]
- [ 0  1  0  0  0  0 13]]
+[[ 3  0  5  0  0  1  0]
+ [ 0  1  0  0  0  2  0]
+ [ 1  0 10  0  1  0  0]
+ [ 0  2  0  3  0  0  0]
+ [ 0  0  0  0 14  0  0]
+ [ 2  0  2  0  0  2  0]
+ [ 0  0  0  0  0  0 17]]
               precision    recall  f1-score   support
 
-           1       0.45      0.62      0.53         8
-           2       0.57      0.80      0.67         5
-           3       0.89      0.62      0.73        13
-           4       0.83      0.71      0.77         7
-           5       0.91      0.83      0.87        12
-           6       0.56      0.71      0.63         7
-           7       1.00      0.93      0.96        14
+           1       0.50      0.33      0.40         9
+           2       0.33      0.33      0.33         3
+           3       0.59      0.83      0.69        12
+           4       1.00      0.60      0.75         5
+           5       0.93      1.00      0.97        14
+           6       0.40      0.33      0.36         6
+           7       1.00      1.00      1.00        17
 
     accuracy                           0.76        66
-   macro avg       0.74      0.75      0.74        66
-weighted avg       0.80      0.76      0.77        66
+   macro avg       0.68      0.63      0.64        66
+weighted avg       0.76      0.76      0.75        66
 
-Training time: 1.9958019256591797ms
+Training time: 1.9893646240234375ms
 ```
+
+#### Dataset con todos los ángulos de la parte derecha de la cara
+Uso PCA para reducir el número de características a 9
+```
+[[ 4  0  3  0  1  1  0]
+ [ 1  2  0  0  0  0  0]
+ [ 2  0 10  0  0  0  0]
+ [ 0  1  0  3  0  1  0]
+ [ 0  0  0  0 14  0  0]
+ [ 0  0  0  0  0  6  0]
+ [ 0  0  0  0  0  0 17]]
+              precision    recall  f1-score   support
+
+           1       0.57      0.44      0.50         9
+           2       0.67      0.67      0.67         3
+           3       0.77      0.83      0.80        12
+           4       1.00      0.60      0.75         5
+           5       0.93      1.00      0.97        14
+           6       0.75      1.00      0.86         6
+           7       1.00      1.00      1.00        17
+
+    accuracy                           0.85        66
+   macro avg       0.81      0.79      0.79        66
+weighted avg       0.85      0.85      0.84        66
+
+Training time: 1.8169879913330078ms
+```
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/KNN_learning_curve_allclasses.png)
 
 ### Análisis del modelo de MLP+PCA en la Raspberry Pi 4
 Los parámetros usados para entrenar el modelo de MLP son:
 ```
 activation="relu"
-hidden_layer_sizes=(30) - sólo una capa oculta con 30 neuronas
+hidden_layer_sizes=(30,30) - dos capas ocultas con 30 neuronas cada una
 solver="adam"
 max_iter=1000
 ```
-#### Dataset con todos los ángulos de la parte derecha de la cara
-Aquí usaré PCA para reducir el número de características a 10
-```
-[[ 7  0  0  0  0  1  0]
- [ 1  4  0  0  0  0  0]
- [ 3  0 10  0  0  0  0]
- [ 0  0  0  7  0  0  0]
- [ 0  1  0  0 11  0  0]
- [ 1  0  0  0  0  6  0]
- [ 0  1  0  0  0  0 13]]
-              precision    recall  f1-score   support
-
-           1       0.58      0.88      0.70         8
-           2       0.67      0.80      0.73         5
-           3       1.00      0.77      0.87        13
-           4       1.00      1.00      1.00         7
-           5       1.00      0.92      0.96        12
-           6       0.86      0.86      0.86         7
-           7       1.00      0.93      0.96        14
-
-    accuracy                           0.88        66
-   macro avg       0.87      0.88      0.87        66
-weighted avg       0.91      0.88      0.89        66
-
-Training time: 3346.7094898223877ms
-```
-
 #### Dataset con sólo los ángulos más influyentes de la parte derecha
 ```
-[[ 7  0  0  0  0  1  0]
- [ 1  4  0  0  0  0  0]
- [ 2  0 10  0  0  1  0]
- [ 0  0  0  5  1  1  0]
- [ 0  1  0  1 10  0  0]
- [ 1  0  1  0  0  5  0]
- [ 0  1  0  0  0  0 13]]
+[[ 6  0  3  0  0  0  0]
+ [ 1  1  0  0  0  1  0]
+ [ 2  0  9  0  1  0  0]
+ [ 0  0  1  4  0  0  0]
+ [ 0  0  0  1 13  0  0]
+ [ 2  0  0  0  0  4  0]
+ [ 0  0  0  0  0  0 17]]
               precision    recall  f1-score   support
 
-           1       0.64      0.88      0.74         8
-           2       0.67      0.80      0.73         5
-           3       0.91      0.77      0.83        13
-           4       0.83      0.71      0.77         7
-           5       0.91      0.83      0.87        12
-           6       0.62      0.71      0.67         7
-           7       1.00      0.93      0.96        14
+           1       0.55      0.67      0.60         9
+           2       1.00      0.33      0.50         3
+           3       0.69      0.75      0.72        12
+           4       0.80      0.80      0.80         5
+           5       0.93      0.93      0.93        14
+           6       0.80      0.67      0.73         6
+           7       1.00      1.00      1.00        17
 
     accuracy                           0.82        66
-   macro avg       0.80      0.80      0.80        66
-weighted avg       0.84      0.82      0.82        66
+   macro avg       0.82      0.74      0.75        66
+weighted avg       0.83      0.82      0.82        66
 
-Training time: 3539.665460586548ms
+Training time: 3471.203565597534ms
 ```
 
+#### Dataset con todos los ángulos de la parte derecha de la cara
+Aquí usaré PCA para reducir el número de características a 13
+```
+[[ 5  0  4  0  0  0  0]
+ [ 0  1  0  0  0  2  0]
+ [ 1  0 10  0  0  1  0]
+ [ 0  0  1  4  0  0  0]
+ [ 0  0  0  1 13  0  0]
+ [ 1  0  0  0  0  5  0]
+ [ 0  0  0  0  0  0 17]]
+              precision    recall  f1-score   support
+
+           1       0.71      0.56      0.63         9
+           2       1.00      0.33      0.50         3
+           3       0.67      0.83      0.74        12
+           4       0.80      0.80      0.80         5
+           5       1.00      0.93      0.96        14
+           6       0.62      0.83      0.71         6
+           7       1.00      1.00      1.00        17
+
+    accuracy                           0.83        66
+   macro avg       0.83      0.75      0.76        66
+weighted avg       0.85      0.83      0.83        66
+
+Training time: 2639.2524242401123ms
+```
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/MLP_learning_curve_allclasses.png)
+
 #### Conclusiones
-
-En cuanto a tiempo de entrenamiento, al ser un dataset muy pequeño, las diferencias son insignificantes. Entre los dos últimos test apenas hay 3 milisegundos de diferencia. En datasets más grandes si se notaría algo, ya que el último test obtiene una mejora del 18,1%.
-
-Hablando de precisión, el modelo entrenado con todos los ángulos de la parte derecha de la cara es el que ha obtenido resultados más precisos. Esto me ha resultado un poco contradictorio, para mí lo esperado es que el último test obtuviese los mejores resultados al haber menos redundancia.
-
-Y a continuación podemos ver una comparación del rendimiento en fps obtenido usando en tiempo real nuestro modelo.
-
-![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/SVM-PCA-FPS.png)
-
-No se puede ver una diferencia razonable entre las tres comparativas, donde fps_1.csv es el primer test, fps_2.csv es el segundo y fps_3.csv es el tercero.
 
