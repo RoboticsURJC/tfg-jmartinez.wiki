@@ -89,6 +89,33 @@ weighted avg       0.81      0.79      0.79        66
 Training time: 9.587287902832031ms
 ```
 
+#### Dataset con todos los ángulos de la parte derecha de la cara (MEJORA)
+Para conseguir esta mejora lo que he hecho es dividir el dataset en entrenamiento y prueba de manera estratificada, al tener un conjunto de datos desbalanceado mejoraremos el desepeño del entrenamiento de nuestro modelo. Además he reducido el número de características a 13 usando PCA.
+```
+[[ 6  0  2  0  0  1  0]
+ [ 0  3  0  0  0  0  0]
+ [ 0  0 12  0  0  0  0]
+ [ 0  0  0  5  0  0  0]
+ [ 0  0  0  1 13  0  0]
+ [ 0  0  0  0  0  6  0]
+ [ 0  0  0  0  0  0 17]]
+              precision    recall  f1-score   support
+
+           1       1.00      0.67      0.80         9
+           2       1.00      1.00      1.00         3
+           3       0.86      1.00      0.92        12
+           4       0.83      1.00      0.91         5
+           5       1.00      0.93      0.96        14
+           6       0.86      1.00      0.92         6
+           7       1.00      1.00      1.00        17
+
+    accuracy                           0.94        66
+   macro avg       0.94      0.94      0.93        66
+weighted avg       0.95      0.94      0.94        66
+
+Training time: 9.979248046875ms
+```
+
 ### Análisis del modelo de KNN+PCA en la Raspberry Pi 4
 Los parámetros usados para entrenar el modelo de KNN son:
 ```
