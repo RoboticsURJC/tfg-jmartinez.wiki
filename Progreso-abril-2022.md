@@ -243,7 +243,7 @@ Training time: 2890.143632888794ms
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/MLP_learning_curve_allclasses.png)
 
-#### Conclusiones
+### Conclusiones
 
 La primero que resalta nada más ver todos los resultados es que en cualquiera de los tres tipos de entrenamiento, los mejores resultados se obtienen usando el dataset que tiene todos los ángulos de la parte derecha cara y reduciendo estos mediante PCA.
 
