@@ -1,5 +1,20 @@
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/portada.png)
 
+## ÍNDICE
+[**SEMANA 1 y 2 (30/03/2022 - 13/04/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#semana-1-y-2-30032022---13042022)
+* [Análisis del modelo de SVM+PCA en la Raspberry Pi 4](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#an%C3%A1lisis-del-modelo-de-svmpca-en-la-raspberry-pi-4)
+     * [Dataset con ángulos de este estudio](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-%C3%A1ngulos-de-este-estudio)
+     * [Dataset con todos los ángulos de la parte derecha de la cara](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-todos-los-%C3%A1ngulos-de-la-parte-derecha-de-la-cara)
+     * [Dataset con sólo los ángulos más influyentes de la parte derecha](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-s%C3%B3lo-los-%C3%A1ngulos-m%C3%A1s-influyentes-de-la-parte-derecha)
+     * [Dataset con todos los ángulos de la parte derecha de la cara (MEJORA)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-todos-los-%C3%A1ngulos-de-la-parte-derecha-de-la-cara-mejora)
+* [Análisis del modelo de KNN+PCA en la Raspberry Pi 4](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#an%C3%A1lisis-del-modelo-de-knnpca-en-la-raspberry-pi-4)
+     * [Dataset con sólo los ángulos más influyentes de la parte derecha](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-s%C3%B3lo-los-%C3%A1ngulos-m%C3%A1s-influyentes-de-la-parte-derecha-1)
+     * [Dataset con todos los ángulos de la parte derecha de la cara](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-todos-los-%C3%A1ngulos-de-la-parte-derecha-de-la-cara-1)
+* [Análisis del modelo de MLP+PCA en la Raspberry Pi 4](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#an%C3%A1lisis-del-modelo-de-mlppca-en-la-raspberry-pi-4)
+     * [Dataset con sólo los ángulos más influyentes de la parte derecha](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-s%C3%B3lo-los-%C3%A1ngulos-m%C3%A1s-influyentes-de-la-parte-derecha-2)
+     * [Dataset con todos los ángulos de la parte derecha de la cara](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-todos-los-%C3%A1ngulos-de-la-parte-derecha-de-la-cara-2)
+* [Conclusiones](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#conclusiones)
+
 ## Semana 1 y 2 (30/03/2022 - 13/04/2022)
 Estas semanas analizaremos el rendimiento de los diferentes modelos en la Raspberry Pi 4.
 
@@ -245,12 +260,12 @@ Training time: 2890.143632888794ms
 
 ### Conclusiones
 
-La primero que resalta nada más ver todos los resultados es que en cualquiera de los tres tipos de entrenamiento, los mejores resultados se obtienen usando el dataset que tiene todos los ángulos de la parte derecha cara y reduciendo estos mediante PCA.
+La primero que resalta nada más ver todos los resultados es que **en cualquiera de los tres tipos de entrenamiento**, los mejores resultados se obtienen usando el **dataset que tiene todos los ángulos de la parte derecha cara** y **reduciendo estos mediante PCA.**
 
-Comparando SVM, KNN y MLP, según este estudio se ha conseguido la mayor precisión con SVM pero si vemos las curvas de entrenamiento estas nos dicen que el modelo de KNN es el que menos overlifting tiene. Agregar más muestras de entrenamiento podría ayudar a reducir el overlifting.
+Comparando **SVM**, **KNN** y **MLP**, según este estudio se ha conseguido **la mayor precisión con SVM** pero si vemos las **curvas de aprendizaje** estas nos dicen que **el modelo de KNN es el que menos overlifting tiene.** Agregar **más muestras** de entrenamiento podría ayudar a **reducir el overlifting.**
 
-En cuanto a tiempo de entrenamiento el modelo de KNN es muy superior a SVM y KNN, es un 449.2 % más rápido que SVM y un 158961.31 % más rápido que MLP. Para nuestro dataset no es determinante, pero si en un futuro se aumentan las muestras de entrenamiento es algo a tener muy en cuenta.
+En cuanto a **tiempo de entrenamiento** el modelo de **KNN** es **muy superior** a **SVM** y **KNN**, es un **449.2 % más rápido que SVM** y un **158961.31 % más rápido que MLP**. Para nuestro dataset no es determinante, pero si en un futuro se aumentan las muestras de entrenamiento es algo a tener **muy en cuenta.**
 
-Comparando los tres modelos haciendo predicciones en tiempo real, podemos ver que tienen un rendimiento muy similar.
+Comparando los tres modelos haciendo **predicciones en tiempo real**, podemos ver que tienen un **rendimiento muy similar.**
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/SVM-KNN-MLP-FPS.png)
