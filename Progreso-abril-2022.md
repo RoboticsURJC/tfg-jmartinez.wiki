@@ -260,7 +260,7 @@ Training time: 2890.143632888794ms
 
 ### Conclusiones
 
-La primero que resalta nada más ver todos los resultados es que **en cualquiera de los tres tipos de entrenamiento**, los mejores resultados se obtienen usando el **dataset que tiene todos los ángulos de la parte derecha cara** y **reduciendo estos mediante PCA.**
+La primero que resalta nada más ver todos los resultados es que **en cualquiera de los tres tipos de entrenamiento**, los mejores resultados se obtienen usando el **dataset que tiene todos los ángulos de la parte derecha de la cara** y **reduciendo estos mediante PCA.**
 
 Comparando **SVM**, **KNN** y **MLP**, según este estudio se ha conseguido **la mayor precisión con SVM** pero si vemos las **curvas de aprendizaje** estas nos dicen que **el modelo de KNN es el que menos overlifting tiene.** Agregar **más muestras** de entrenamiento podría ayudar a **reducir el overlifting.**
 
