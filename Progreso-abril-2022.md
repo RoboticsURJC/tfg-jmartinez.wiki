@@ -90,7 +90,7 @@ Training time: 9.587287902832031ms
 ```
 
 #### Dataset con todos los ángulos de la parte derecha de la cara (MEJORA)
-Para conseguir esta mejora lo que he hecho es dividir el dataset en entrenamiento y prueba de manera estratificada, al tener un conjunto de datos desbalanceado mejoraremos el desepeño del entrenamiento de nuestro modelo. Además he reducido el número de características a 13 usando PCA.
+Para conseguir esta mejora lo que he hecho es dividir el dataset en entrenamiento y prueba de manera estratificada, al tener un conjunto de datos desbalanceado dividiendo de esta manera mejoraremos el desepeño del entrenamiento de nuestro modelo. Además he reducido el número de características a 13 usando PCA.
 ```
 [[ 6  0  2  0  0  1  0]
  [ 0  3  0  0  0  0  0]
@@ -217,31 +217,40 @@ Training time: 3471.203565597534ms
 #### Dataset con todos los ángulos de la parte derecha de la cara
 Aquí usaré PCA para reducir el número de características a 13
 ```
-[[ 5  0  4  0  0  0  0]
+[[ 6  0  3  0  0  0  0]
  [ 0  1  0  0  0  2  0]
- [ 1  0 10  0  0  1  0]
- [ 0  0  1  4  0  0  0]
- [ 0  0  0  1 13  0  0]
- [ 1  0  0  0  0  5  0]
+ [ 2  0 10  0  0  0  0]
+ [ 0  0  0  5  0  0  0]
+ [ 0  0  0  0 14  0  0]
+ [ 2  0  0  0  0  4  0]
  [ 0  0  0  0  0  0 17]]
               precision    recall  f1-score   support
 
-           1       0.71      0.56      0.63         9
+           1       0.60      0.67      0.63         9
            2       1.00      0.33      0.50         3
-           3       0.67      0.83      0.74        12
-           4       0.80      0.80      0.80         5
-           5       1.00      0.93      0.96        14
-           6       0.62      0.83      0.71         6
+           3       0.77      0.83      0.80        12
+           4       1.00      1.00      1.00         5
+           5       1.00      1.00      1.00        14
+           6       0.67      0.67      0.67         6
            7       1.00      1.00      1.00        17
 
-    accuracy                           0.83        66
-   macro avg       0.83      0.75      0.76        66
-weighted avg       0.85      0.83      0.83        66
+    accuracy                           0.86        66
+   macro avg       0.86      0.79      0.80        66
+weighted avg       0.87      0.86      0.86        66
 
-Training time: 2639.2524242401123ms
+Training time: 2890.143632888794ms
 ```
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/MLP_learning_curve_allclasses.png)
 
 #### Conclusiones
 
+La primero que resalta nada más ver todos los resultados es que en cualquiera de los tres tipos de entrenamiento, los mejores resultados se obtienen usando el dataset que tiene todos los ángulos de la parte derecha cara y reduciendo estos mediante PCA.
+
+Comparando SVM, KNN y MLP, según este estudio se ha conseguido la mayor precisión con SVM pero si vemos las curvas de entrenamiento estas nos dicen que el modelo de KNN es el que menos overlifting tiene. Agregar más muestras de entrenamiento podría ayudar a reducir el overlifting.
+
+En cuanto a tiempo de entrenamiento el modelo de KNN es muy superior a SVM y KNN, es un 449.2 % más rápido que SVM y un 158961.31 % más rápido que MLP. Para nuestro dataset no es determinante, pero si en un futuro se aumentan las muestras de entrenamiento es algo a tener muy en cuenta.
+
+Comparando los tres modelos haciendo predicciones en tiempo real, podemos ver que tienen un rendimiento muy similar.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/SVM-KNN-MLP-FPS.png)
