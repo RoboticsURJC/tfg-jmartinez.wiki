@@ -14,6 +14,9 @@
      * [Dataset con sólo los ángulos más influyentes de la parte derecha](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-s%C3%B3lo-los-%C3%A1ngulos-m%C3%A1s-influyentes-de-la-parte-derecha-2)
      * [Dataset con todos los ángulos de la parte derecha de la cara](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-todos-los-%C3%A1ngulos-de-la-parte-derecha-de-la-cara-2)
 * [Conclusiones](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#conclusiones)
+     * [TEST SVM EN TIEMPO REAL (YOUTUBE VÍDEO)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-svm-en-tiempo-real-youtube-v%C3%8Ddeo)
+     * [TEST KNN EN TIEMPO REAL (YOUTUBE VÍDEO)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-knn-en-tiempo-real-youtubr-v%C3%8Ddeo)
+     * [TEST MLP EN TIEMPO REAL (YOUTUBE VÍDEO)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-mlp-en-tiempo-real-youtubr-v%C3%8Ddeo)
 
 ## Semana 1 y 2 (30/03/2022 - 13/04/2022)
 Estas semanas analizaremos el rendimiento de los diferentes modelos en la Raspberry Pi 4.
