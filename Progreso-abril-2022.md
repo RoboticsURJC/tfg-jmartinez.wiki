@@ -204,7 +204,7 @@ Los parámetros usados para entrenar el modelo de MLP son:
 activation="relu"
 hidden_layer_sizes=(30,30) - dos capas ocultas con 30 neuronas cada una
 solver="adam"
-max_iter=1000
+max_iter=5000
 ```
 #### Dataset con sólo los ángulos más influyentes de la parte derecha
 ```
@@ -279,4 +279,92 @@ Comparando los tres modelos haciendo **predicciones en tiempo real**, podemos ve
 
 ### En búsqueda de robustez para nuestra herramienta
 
-TO DO
+Una vez realizados los estudios anteriores nos damos cuenta de que aunque se hayan obtenido **buenos resultados en el entrenamiento**, luego al probar los modelos con **sujetos reales no predice muy bien algunas clases**. Como nuestro objetivo es crear una herramienta que de alguna manera se pueda usar, buscaremos **más robustez eliminando las clases que den más problemas**. Dejaremos únicamente las emociones simples: **anger, happy, surprise, sadness**. Son las más **generales** y más **representativas**.
+
+#### Entrenamiento con SVM+PCA
+Los parámetros usados para entrenar el modelo de SVM son:
+```
+C=50
+kernel='rbf'
+gamma='scale'
+```
+PCA se ha usado para reducir el número de características a 15.
+```
+[[ 9  0  0  0]
+ [ 0 14  0  0]
+ [ 0  0  5  0]
+ [ 1  0  0 16]]
+              precision    recall  f1-score   support
+
+           1       0.90      1.00      0.95         9
+           5       1.00      1.00      1.00        14
+           6       1.00      1.00      1.00         5
+           7       1.00      0.94      0.97        17
+
+    accuracy                           0.98        45
+   macro avg       0.97      0.99      0.98        45
+weighted avg       0.98      0.98      0.98        45
+
+Training time: 3.9272308349609375ms
+```
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/SVM_learning_curve_4classes.png)
+
+#### Entrenamiento con KNN+PCA
+Los parámetros usados para entrenar el modelo de KNN son:
+```
+n_neighbors=3
+p=2
+metric="minkowski"
+```
+PCA se ha usado para reducir el número de características a 9.
+```
+[[ 7  1  1  0]
+ [ 0 14  0  0]
+ [ 0  0  5  0]
+ [ 1  0  0 16]]
+              precision    recall  f1-score   support
+
+           1       0.88      0.78      0.82         9
+           5       0.93      1.00      0.97        14
+           6       0.83      1.00      0.91         5
+           7       1.00      0.94      0.97        17
+
+    accuracy                           0.93        45
+   macro avg       0.91      0.93      0.92        45
+weighted avg       0.94      0.93      0.93        45
+
+Training time: 1.6300678253173828ms
+```
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/KNN_learning_curve_4classes.png)
+
+#### Entrenamiento con MLP+PCA
+Los parámetros usados para entrenar el modelo de MLP son:
+```
+activation="relu"
+hidden_layer_sizes=(30,30,10) - dos capas ocultas con 30 neuronas cada una y una tercera con 10 neuronas.
+solver="adam"
+max_iter=5000
+```
+PCA se ha usado para reducir el número de características a 13.
+```
+[[ 8  1  0  0]
+ [ 0 14  0  0]
+ [ 0  0  5  0]
+ [ 0  0  1 16]]
+              precision    recall  f1-score   support
+
+           1       1.00      0.89      0.94         9
+           5       0.93      1.00      0.97        14
+           6       0.83      1.00      0.91         5
+           7       1.00      0.94      0.97        17
+
+    accuracy                           0.96        45
+   macro avg       0.94      0.96      0.95        45
+weighted avg       0.96      0.96      0.96        45
+
+Training time: 2157.1857929229736ms
+```
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/MLP_learning_curve_4classes.png)
