@@ -269,3 +269,7 @@ En cuanto a **tiempo de entrenamiento** el modelo de **KNN** es **muy superior**
 Comparando los tres modelos haciendo **predicciones en tiempo real**, podemos ver que tienen un **rendimiento muy similar.**
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/SVM-KNN-MLP-FPS.png)
+
+#### [TEST SVM EN TIEMPO REAL (YOUTUBE VÍDEO)](https://youtu.be/k9af4bg-PmI)
+#### [TEST KNN EN TIEMPO REAL (YOUTUBR VÍDEO)](https://youtu.be/UvVx7bc9F_o)
+#### [TEST MLP EN TIEMPO REAL (YOUTUBR VÍDEO)](https://youtu.be/h2QX7HEPbIo)
