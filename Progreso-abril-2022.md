@@ -368,3 +368,7 @@ Training time: 2157.1857929229736ms
 ```
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/MLP_learning_curve_4classes.png)
+
+#### [TEST SVM EN TIEMPO REAL (YOUTUBE VÍDEO)](https://youtu.be/Nb5WXVX3TEQ)
+#### [TEST KNN EN TIEMPO REAL (YOUTUBE VÍDEO)](https://youtu.be/8Vw0ZZeBl_o)
+#### [TEST MLP EN TIEMPO REAL (YOUTUBE VÍDEO)](https://youtu.be/dRfAiaMa4Og)
