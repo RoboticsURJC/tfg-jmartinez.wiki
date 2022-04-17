@@ -21,7 +21,9 @@
      * [Entrenamiento con SVM+PCA](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#entrenamiento-con-svmpca)
      * [Entrenamiento con KNN+PCA](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#entrenamiento-con-knnpca)
      * [Entrenamiento con MLP+PCA](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#entrenamiento-con-mlppca)
-
+     * [Test SVM en tiempo real (Youtube vídeo)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-svm-en-tiempo-real-youtube-v%C3%ADdeo-1)
+     * [Test KNN en tiempo real (Youtube vídeo)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-knn-en-tiempo-real-youtube-v%C3%ADdeo-1)
+     * [Test MLP en tiempo real (Youtube vídeo)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-mlp-en-tiempo-real-youtube-v%C3%ADdeo-1)
 
 ## Semana 1 y 2 (30/03/2022 - 13/04/2022)
 Estas semanas analizaremos el rendimiento de los diferentes modelos en la Raspberry Pi 4.
