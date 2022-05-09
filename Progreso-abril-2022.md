@@ -1,7 +1,7 @@
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/portada.png)
 
 ## ÍNDICE
-[**SEMANA 1 y 2 (30/03/2022 - 13/04/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#semana-1-y-2-30032022---13042022)
+[**SEMANAS 1 y 2 (30/03/2022 - 13/04/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#semana-1-y-2-30032022---13042022)
 * [Análisis del modelo de SVM+PCA en la Raspberry Pi 4](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#an%C3%A1lisis-del-modelo-de-svmpca-en-la-raspberry-pi-4)
      * [Dataset con ángulos de este estudio](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-%C3%A1ngulos-de-este-estudio)
      * [Dataset con todos los ángulos de la parte derecha de la cara](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#dataset-con-todos-los-%C3%A1ngulos-de-la-parte-derecha-de-la-cara)
@@ -24,6 +24,8 @@
      * [Test SVM en tiempo real (Youtube vídeo)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-svm-en-tiempo-real-youtube-v%C3%ADdeo-1)
      * [Test KNN en tiempo real (Youtube vídeo)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-knn-en-tiempo-real-youtube-v%C3%ADdeo-1)
      * [Test MLP en tiempo real (Youtube vídeo)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-mlp-en-tiempo-real-youtube-v%C3%ADdeo-1)
+[**SEMANAS 2 Y 3 (13/04/2022 - 27/04/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#semana-3-y-4-13042022---27042022)
+* [Raspberry Pi OS 64 bits (bullseye)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#raspberry-pi-os-64-bits-bullseye)
 
 ## Semana 1 y 2 (30/03/2022 - 13/04/2022)
 Estas semanas analizaremos el rendimiento de los diferentes modelos en la Raspberry Pi 4.
@@ -381,22 +383,22 @@ Training time: 2157.1857929229736ms
 #### [Test MLP en tiempo real (Youtube vídeo)](https://youtu.be/dRfAiaMa4Og)
 
 ## Semana 3 Y 4 (13/04/2022 - 27/04/2022)
-Durante estas semanas se encuentran mis intentos de conseguir instalar ROS2 en la Raspberry Pi 4. En [Diciembre de 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-diciembre-2021#semana-5-23122021---30122021) conseguí instalar ROS Noetic en la versión de 32 bits de Raspberry Pi OS (buster), pero actualmente me propuse conseguir instalar ROS2 para aportar más novedad al TFG.
+Durante estas semanas se encuentran mis intentos de conseguir **instalar ROS2** en la **Raspberry Pi 4**. En [Diciembre de 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-diciembre-2021#semana-5-23122021---30122021) conseguí instalar **ROS Noetic** en la versión de 32 bits de Raspberry Pi OS (buster), pero actualmente me propuse conseguir instalar **ROS2** para aportar más **novedad** al **TFG**.
 
-Buscando en la documentación de ROS2 descubrí que no existía ninguna versión de ROS2 compatible con 32bits, entonces tocaba cambiar de sistema operativo a la Raspberry. Lo fácil era instalarle Ubuntu, pero de esa manera perdería mucho rendimiento ya que ese sistema operativo no está optimizado para rpi.
+Buscando en la **documentación de ROS2** descubrí que no existía **ninguna versión de ROS2 compatible con 32bits**, entonces tocaba cambiar de sistema operativo a la Raspberry. Lo **fácil** era instalarle **Ubuntu**, pero de esa manera **perdería mucho rendimiento** ya que ese sistema operativo no está optimizado para rpi.
 
-Siguiendo con la documentación de ROS2 Foxy y de ROS2 Galactic obtuve los siguientes datos de compatibilidad además de Ubuntu:
+Siguiendo con la **documentación** de **ROS2 Foxy** y de **ROS2 Galactic** obtuve los siguientes **datos de compatibilidad** además de Ubuntu:
 
-* ROS2 Foxy: Debian Linux - Buster (10) 64-bit
-* ROS2 Galactic: Debian Linux - Bullseye (11) 64-bit
+* **ROS2 Foxy:** Debian Linux - Buster (10) 64-bit
+* **ROS2 Galactic:** Debian Linux - Bullseye (11) 64-bit
 
-Sabemos que Raspberry Pi OS está basado en Debian, entonces eso parecían buenas noticias. Versión de Raspberry Pi OS de 64 bits (buster) no existía pero la versión de 64 bits (bullseye) sí, por lo tanto me lancé a instalar dicho sistema operativo y ROS2 Galactic.
+Sabemos que **Raspberry Pi OS está basado en Debian**, entonces eso parecían buenas noticias. Versión de Raspberry Pi OS de 64 bits (buster) no existía pero **la versión de 64 bits (bullseye) sí**, por lo tanto me lancé a instalar dicho sistema operativo y ROS2 Galactic.
 
 ### Raspberry Pi OS 64 bits (bullseye)
 
-El primer problema que me encontré en este sistema operativo es que la librería de PiCamera no es compatible todavía, por lo tanto para probar nuestra aplicación tuve que usar OpenCV para leer los frames de la cámara.  
-Realizando esta prueba me llevé una gran sorpresa y es que la aplicación funcionaba a 25fps, ¡el doble que en el otro SO!.
+El primer problema que me encontré en este sistema operativo es que **la librería de PiCamera no es compatible todavía**, por lo tanto para probar nuestra aplicación tuve que usar **OpenCV** para leer los frames de la cámara.  
+Realizando esta prueba me llevé **una gran sorpresa** y es que **la aplicación funcionaba a 25fps**, ¡el **doble** que en el otro SO!.
 
-Ahora sí, intentando construir ROS2 Galactic desde las fuentes me topé con que algunos paquetes no eran compatibles con la arquitectura de un procesador ARM (arm64). Probé con ROS e igualmente tampoco fue posible.
+Ahora sí, intentando construir **ROS2 Galactic desde las fuentes** me topé con que algunos paquetes **no eran compatibles con la arquitectura de un procesador ARM** (arm64). Probé con **ROS** e igualmente tampoco fue posible.
 
-Tras estas malas noticias, únicamente queda volver a la versión anterior de Raspberry Pi OS y seguir con ROS Noetic.
+Tras estas **malas noticias**, únicamente queda volver a la versión anterior de Raspberry Pi OS y seguir con **ROS Noetic**.
