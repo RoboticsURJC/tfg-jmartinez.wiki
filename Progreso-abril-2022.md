@@ -24,6 +24,7 @@
      * [Test SVM en tiempo real (Youtube vídeo)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-svm-en-tiempo-real-youtube-v%C3%ADdeo-1)
      * [Test KNN en tiempo real (Youtube vídeo)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-knn-en-tiempo-real-youtube-v%C3%ADdeo-1)
      * [Test MLP en tiempo real (Youtube vídeo)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#test-mlp-en-tiempo-real-youtube-v%C3%ADdeo-1)
+
 [**SEMANAS 2 Y 3 (13/04/2022 - 27/04/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#semana-3-y-4-13042022---27042022)
 * [Raspberry Pi OS 64 bits (bullseye)](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022#raspberry-pi-os-64-bits-bullseye)
 
