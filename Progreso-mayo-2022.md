@@ -2,7 +2,7 @@
 
 ### Usando validación cruzada para generalizar los modelos
 
-Hasta ahora lo que hacíamos es dividir el conjunto de datos en una proporción 80:20 (**80% datos de entrenamiento** y **20% datos de prueba**) y posteriormente entrenábamos ese 80% con uno de los algoritmos y los respectivos parámetros escogidos.
+Hasta ahora lo que hacíamos es dividir el conjunto de datos en una proporción 80:20 (**80% datos de entrenamiento** y **20% datos de prueba**) y posteriormente entrenábamos ese 80% con uno de los algoritmos y los respectivos parámetros escogidos y mediamos su rendimiento usando el 20% restante de los datos.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/mayo2022/80train_20test.png)
 
