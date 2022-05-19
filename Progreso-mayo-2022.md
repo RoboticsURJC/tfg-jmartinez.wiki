@@ -4,6 +4,8 @@
 
 Hasta ahora lo que hacíamos es dividir el conjunto de datos en una proporción 80:20 (**80% datos de entrenamiento** y **20% datos de prueba**) y posteriormente entrenábamos ese 80% con uno de los algoritmos y los respectivos parámetros escogidos.
 
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/mayo2022/80train_20test.png)
+
 #### Ejemplo KNN
 Si vamos a **entrenar con KNN** el principal objetivo es encontrar el **número de vecinos más óptimo (k)**. Nosotros lo que estábamos haciendo es **entrenar** nuestro modelo con diferentes valores de **k** y **estudiar** cual de ellos es el que ofrecía más **porcentaje de acierto**. Para ello **entrenábamos con el 80%** de los datos y probábamos el **rendimiento con el 20%** restante.
 
@@ -17,7 +19,17 @@ Si queremos generalizar el resultado de nuestro algoritmo debemos probarlo con m
 
 Usando **KFold** lo que conseguiremos es usar **todos los datos como prueba** y **todos los datos como entrenamiento** al terminar todas las iteraciones. Viendo la imagen anterior podemos observar que el algoritmo **divide** el conjunto de datos en **4 partes iguales** (esto es totalmente personalizable y sería el valor **K** del algoritmo, lo que hace referencia a los **pliegues**) y en cada iteración el conjunto de **datos de prueba** va **"moviéndose"** a la derecha.
 
-CONTINUARÁ...
+Una vez hecha la separación lo que tendríamos que hacer sería **probar cada una de las k (vecinos de KNN)** en cada una de las **iteraciones de KFold**. El **resultado sería una matriz** como la que vemos en la siguiente imagen.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/mayo2022/KFold_KNN.png)
+
+Tras realizar las **medias de las iteraciones** nos quedaría el **porcentaje de acierto medio** para cada una de las **k (vecinos)** y entonces ahora ya sí podríamos elegir la **mejor k de manera más general** y evitando en mayor medida el **overlifting**.
+
+Hasta aquí estaría todo resuelto si sólo usáramos KNN para entrenar nuestro modelo pero no es el caso, nosotros también estamos usando PCA. Al tener otro parámetro para optimizar (el número de componentes de PCA, osea el número de características que mantiene) pasamos a un problema de dimensión 3 en vez de dimensión 2. 
+
+La forma de resolverlo es la misma, pero al tener una dimensión más es algo más complejo. Un ejemplo sería la siguiente imagen, en ella se están buscando vecinos (entre 1 y 7) y componentes de PCA (entre 1 y 5). Esto es un caso simplificado para poder visualizarlo bien.
+
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/mayo2022/KFold_KNN_PCA.png)
 
 ### Paquete de ROS para detectar emociones funcionando en Raspberry Pi 4
 
