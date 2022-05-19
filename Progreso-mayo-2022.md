@@ -13,7 +13,7 @@ De este estudio obtuvimos que el **mejor resultado** fue con **k=3**, un **93% d
 
 Hasta aquí parece todo correcto, pero... **¿si probamos con nuevos datos ese acierto se seguirá manteniendo en 93%?**. La respuesta es que **NO**. 
 
-Si queremos generalizar el resultado de nuestro algoritmo debemos probarlo con más datos nuevos, ¿pero cómo hacemos eso si no tenemos más datos?. Aquí entra en juego la validación cruzada K-Fold.
+**Si queremos generalizar** el resultado de nuestro algoritmo **debemos probarlo con más datos nuevos**, ¿cómo hacemos eso si no tenemos más datos?. Aquí entra en juego la **validación cruzada K-Fold.**
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/mayo2022/KFold_explanation.png)
 
@@ -25,11 +25,13 @@ Una vez hecha la separación lo que tendríamos que hacer sería **probar cada u
 
 Tras realizar las **medias de las iteraciones** nos quedaría el **porcentaje de acierto medio** para cada una de las **k (vecinos)** y entonces ahora ya sí podríamos elegir la **mejor k de manera más general** y evitando en mayor medida el **overlifting**.
 
-Hasta aquí estaría todo resuelto si sólo usáramos KNN para entrenar nuestro modelo pero no es el caso, nosotros también estamos usando PCA. Al tener otro parámetro para optimizar (el número de componentes de PCA, osea el número de características que mantiene) pasamos a un problema de dimensión 3 en vez de dimensión 2. 
+Hasta aquí estaría **todo resuelto** si **sólo** usáramos **KNN** para entrenar nuestro modelo pero no es el caso, nosotros **también estamos usando PCA**. Al tener otro parámetro para optimizar (el número de componentes de PCA, osea el número de características que mantiene) pasamos a un problema de **dimensión 3 en vez de dimensión 2.**
 
-La forma de resolverlo es la misma, pero al tener una dimensión más es algo más complejo. Un ejemplo sería la siguiente imagen, en ella se están buscando vecinos (entre 1 y 7) y componentes de PCA (entre 1 y 5). Esto es un caso simplificado para poder visualizarlo bien.
+La forma de resolverlo es la misma, pero al tener una dimensión más es algo **más complejo.** Un ejemplo sería la siguiente imagen, en ella se están buscando vecinos (entre 1 y 7) y componentes de PCA (entre 1 y 5). Esto es un **caso simplificado** para poder visualizarlo bien.
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/mayo2022/KFold_KNN_PCA.png)
+
+**El valor más alto** de la última matriz nos indicará cual es la **combinación más óptima** de **vecinos de KNN** y **componentes de PCA**. Para el **algoritmo SVM** sería hacer lo mismo pero en vez de buscar el número de vecinos, se busca el **parámetro de regularización (C).**
 
 ### Paquete de ROS para detectar emociones funcionando en Raspberry Pi 4
 
