@@ -1,3 +1,5 @@
+![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/mayo2022/portada.png)
+
 ## Semana 1 y 2 (04/05/2022 - 19/05/2022)
 
 ### Usando validación cruzada para generalizar los modelos
