@@ -33,7 +33,9 @@ La forma de resolverlo es la misma, pero al tener una dimensión más es algo **
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/mayo2022/KFold_KNN_PCA.png)
 
-**El valor más alto** de la última matriz nos indicará cual es la **combinación más óptima** de **vecinos de KNN** y **componentes de PCA**. Para el **algoritmo SVM** sería hacer lo mismo pero en vez de buscar el número de vecinos, se busca el **parámetro de regularización (C).**
+**El valor más alto** de la última matriz nos indicará cual es la **combinación más óptima** de **vecinos de KNN** y **componentes de PCA**. 
+
+Para el **algoritmo SVM** sería hacer lo mismo pero en vez de buscar el número de vecinos, se busca el **parámetro de regularización (C).**
 
 Más información [aquí](https://www.mygreatlearning.com/blog/cross-validation/).
 
