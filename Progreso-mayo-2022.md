@@ -41,4 +41,4 @@ Más información [aquí](https://www.mygreatlearning.com/blog/cross-validation/
 
 ### Paquete de ROS para detectar emociones funcionando en Raspberry Pi 4
 
-(Explicar)
+El paquete se puede encontrar [aquí](https://github.com/jmrtzma/emotion_detection_ros).
