@@ -39,6 +39,14 @@ Para el **algoritmo SVM** sería hacer lo mismo pero en vez de buscar el número
 
 Más información [aquí](https://www.mygreatlearning.com/blog/cross-validation/).
 
+Los parámetros óptimos obtenidos para KNN+PCA han sido:
+* k = 7
+* n_components = 11
+
+Los parámetros óptimos obtenidos para SVM+PCA han sido:
+* C = 11
+* n_components = 19
+
 ### Paquete de ROS para detectar emociones funcionando en Raspberry Pi 4
 
 El paquete se puede encontrar [aquí](https://github.com/jmrtzma/emotion_detection_ros).
