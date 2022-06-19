@@ -35,7 +35,7 @@ La forma de resolverlo es la misma, pero al tener una dimensión más es algo **
 
 **El valor más alto** de la última matriz nos indicará cual es la **combinación más óptima** de **vecinos de KNN** y **componentes de PCA**. 
 
-Para el **algoritmo SVM** sería hacer lo mismo pero en vez de buscar el número de vecinos, se busca el **parámetro de regularización (C).**
+Para el **algoritmo SVM** sería hacer lo mismo pero en vez de buscar el número de vecinos, se busca el **parámetro de regularización (C)**, y para **MLP** el número de capas ocultas y sus neuronas.
 
 Más información [aquí](https://www.mygreatlearning.com/blog/cross-validation/).
 
@@ -44,8 +44,12 @@ Los parámetros óptimos obtenidos para KNN+PCA han sido:
 * n_components = 11
 
 Los parámetros óptimos obtenidos para SVM+PCA han sido:
-* C = 11
-* n_components = 19
+* C = 21
+* n_components = 11
+
+Los parámetros óptimos obtenidos para MLP+PCA han sido:
+* hidden_layer_sizes = (17)
+* n_components = 11
 
 ### Paquete de ROS para detectar emociones funcionando en Raspberry Pi 4
 
