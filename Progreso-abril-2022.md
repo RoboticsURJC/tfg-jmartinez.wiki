@@ -283,9 +283,17 @@ Comparando los tres modelos haciendo **predicciones en tiempo real**, podemos ve
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/SVM-KNN-MLP-FPS.png)
 
-#### [Test SVM en tiempo real (Youtube vídeo)](https://youtu.be/k9af4bg-PmI)
-#### [Test KNN en tiempo real (Youtube vídeo)](https://youtu.be/UvVx7bc9F_o)
-#### [Test MLP en tiempo real (Youtube vídeo)](https://youtu.be/h2QX7HEPbIo)
+#### Test SVM en tiempo real (Youtube vídeo)
+
+[![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/testSVM1.png)](https://youtu.be/k9af4bg-PmI)
+
+#### Test KNN en tiempo real (Youtube vídeo)
+
+[![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/testKNN1.png)](https://youtu.be/UvVx7bc9F_o)
+
+#### Test MLP en tiempo real (Youtube vídeo)
+
+[![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/testMLP1.png)](https://youtu.be/h2QX7HEPbIo)
 
 ### En búsqueda de robustez para nuestra herramienta
 
@@ -379,9 +387,17 @@ Training time: 2157.1857929229736ms
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/MLP_learning_curve_4classes.png)
 
-#### [Test SVM en tiempo real (Youtube vídeo)](https://youtu.be/Nb5WXVX3TEQ)
-#### [Test KNN en tiempo real (Youtube vídeo)](https://youtu.be/8Vw0ZZeBl_o)
-#### [Test MLP en tiempo real (Youtube vídeo)](https://youtu.be/dRfAiaMa4Og)
+#### Test SVM en tiempo real (Youtube vídeo)
+
+[![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/testSVM2.png)](https://youtu.be/Nb5WXVX3TEQ)
+
+#### Test KNN en tiempo real (Youtube vídeo)
+
+[![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/testKNN2.png)](https://youtu.be/8Vw0ZZeBl_o)
+
+#### Test MLP en tiempo real (Youtube vídeo)
+
+[![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/abril2022/testMLP2.png)](https://youtu.be/dRfAiaMa4Og)
 
 ## Semana 3 Y 4 (13/04/2022 - 27/04/2022)
 Durante estas semanas se encuentran mis intentos de conseguir **instalar ROS2** en la **Raspberry Pi 4**. En [Diciembre de 2021](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-diciembre-2021#semana-5-23122021---30122021) conseguí instalar **ROS Noetic** en la versión de 32 bits de Raspberry Pi OS (buster), pero actualmente me propuse conseguir instalar **ROS2** para aportar más **novedad** al **TFG**.
