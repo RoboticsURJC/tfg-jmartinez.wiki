@@ -1,6 +1,12 @@
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/mayo2022/portada.png)
 
-## Semana 1 y 2 (04/05/2022 - 19/05/2022)
+## ÍNDICE
+[**SEMANAS 1 y 2 (04/05/2022 - 19/05/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-mayo-2022#semana-1-y-2-04052022---19052022)
+* [Usando validación cruzada para generalizar los modelos](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-mayo-2022#usando-validaci%C3%B3n-cruzada-para-generalizar-los-modelos)
+    * [Ejemplo KNN](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-mayo-2022#ejemplo-knn)
+* [Paquete de ROS para detectar emociones funcionando en Raspberry Pi 4](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-mayo-2022#paquete-de-ros-para-detectar-emociones-funcionando-en-raspberry-pi-4)
+
+## Semanas 1 y 2 (04/05/2022 - 19/05/2022)
 
 ### Usando validación cruzada para generalizar los modelos
 
@@ -38,6 +44,8 @@ La forma de resolverlo es la misma, pero al tener una dimensión más es algo **
 Para el **algoritmo SVM** sería hacer lo mismo pero en vez de buscar el número de vecinos, se busca el **parámetro de regularización (C)**, y para **MLP** el número de capas ocultas y sus neuronas.
 
 Más información [aquí](https://www.mygreatlearning.com/blog/cross-validation/).
+
+### Parámetros óptimos obtenidos con la validación cruzada para KNN, SVM y MLP
 
 Los parámetros óptimos obtenidos para KNN+PCA han sido:
 * k = 7
