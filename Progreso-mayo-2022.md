@@ -4,6 +4,7 @@
 [**SEMANAS 1 y 2 (04/05/2022 - 19/05/2022)**](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-mayo-2022#semana-1-y-2-04052022---19052022)
 * [Usando validación cruzada para generalizar los modelos](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-mayo-2022#usando-validaci%C3%B3n-cruzada-para-generalizar-los-modelos)
     * [Ejemplo KNN](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-mayo-2022#ejemplo-knn)
+    * [Parámetros óptimos obtenidos con la validación cruzada para KNN, SVM y MLP](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-mayo-2022#par%C3%A1metros-%C3%B3ptimos-obtenidos-con-la-validaci%C3%B3n-cruzada-para-knn-svm-y-mlp)
 * [Paquete de ROS para detectar emociones funcionando en Raspberry Pi 4](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-mayo-2022#paquete-de-ros-para-detectar-emociones-funcionando-en-raspberry-pi-4)
 
 ## Semanas 1 y 2 (04/05/2022 - 19/05/2022)
