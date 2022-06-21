@@ -45,7 +45,7 @@ Para el **algoritmo SVM** sería hacer lo mismo pero en vez de buscar el número
 
 Más información [aquí](https://www.mygreatlearning.com/blog/cross-validation/).
 
-### Parámetros óptimos obtenidos con la validación cruzada para KNN, SVM y MLP
+#### Parámetros óptimos obtenidos con la validación cruzada para KNN, SVM y MLP
 
 Los parámetros óptimos obtenidos para KNN+PCA han sido:
 * k = 7
