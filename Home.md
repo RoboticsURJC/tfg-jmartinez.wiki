@@ -7,7 +7,7 @@ Voy a realizar el **Trabajo de Fin de Grado** en el curso **2021/2022**, teniend
 
 El tema y título final del trabajo es: **Sistema de detección de emociones faciales para un robot de bajo coste basado en ROS.**
 
-Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobre mi progreso desarrollando el TFG.  
+Esta **wiki** de Github está diseñada para subir semanalmente **actualizaciones sobre mi progreso** desarrollando el TFG.  
 La **herramienta final** desarrollada para ROS se encuentra [aquí](https://github.com/jmrtzma/emotion_detection_ros).
 
 ## Contenidos
