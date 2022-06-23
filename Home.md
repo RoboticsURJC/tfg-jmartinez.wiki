@@ -3,8 +3,12 @@
 Soy Javier Martínez ([jmrtzma](https://github.com/jmrtzma)) estudiante de **Ingeniería de Robótica Software** en la **Universidad Rey Juan Carlos**.
 
 ## Información
-Voy a realizar el Trabajo de Fin de Grado en el curso 2021/2022, teniendo como objetivo aplicar técnicas de Machine Learning en sistemas robóticos de bajo coste.  
+Voy a realizar el Trabajo de Fin de Grado en el curso 2021/2022, teniendo como objetivo aplicar técnicas de Machine Learning en sistemas robóticos de bajo coste. 
+
+El tema y título final del trabajo es: **Sistema de detección de emociones faciales para un robot de bajo coste basado en ROS.**
+
 Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobre mi progreso desarrollando el TFG.
+La herramienta final desarrollada para ROS se encuentra [aquí](https://github.com/jmrtzma/emotion_detection_ros).
 
 ## Contenidos
 Meses de investigación y aprendizaje para encontrar un tema de TFG:
