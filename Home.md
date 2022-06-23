@@ -18,6 +18,7 @@ Desarrollo del TFG:
 * [Marzo 2022](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-marzo-2022)
 * [Abril 2022](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-abril-2022)
 * [Mayo 2022](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-mayo-2022)
+* Junio 2022: Dedicado a terminar de escribir la [memoria](https://github.com/jmvega/tfg-jmartinez/tree/main/memoria) y depurar el [paquete de ROS](https://github.com/jmrtzma/emotion_detection_ros).
 
 ## Tutor
 Julio Vega ([jmvega](https://github.com/jmvega))
