@@ -63,6 +63,7 @@ Los parámetros óptimos obtenidos para MLP+PCA han sido:
 ### Paquete de ROS para detectar emociones funcionando en Raspberry Pi 4
 
 El paquete se puede encontrar [aquí](https://github.com/jmrtzma/emotion_detection_ros).
+Se puede ver una demo de su uso en [este vídeo](https://youtu.be/SeQapLUDexM).
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/mayo2022/1_face_ros.png)
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/mayo2022/2_face_ros.png)
