@@ -48,6 +48,8 @@ Más información [aquí](https://www.mygreatlearning.com/blog/cross-validation/
 
 #### Parámetros óptimos obtenidos con la validación cruzada para KNN, SVM y MLP
 
+Los scripts utilizados para encontrar los parámetros óptimos de cada algoritmo se encuentran en la carpeta [k_fold_cross_validation](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/emotion_detection_emotional_mesh/k_fold_cross_validation).
+
 Los parámetros óptimos obtenidos para KNN+PCA han sido:
 * k = 7
 * n_components = 11
