@@ -46,9 +46,9 @@ optional arguments:
   --savebugs   Activa el guardado de fallos del algoritmo en fichero .csv
   --time TIME  Duracion en segundos del guardado de datos (int). Default: 30s
 ```
-Un ejemplo de fichero es [fps_dlib_test3.csv](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/dataFPS/dlibTest/fps_dlib_test3.csv), como podemos ver los datos se guardan de la forma: **fps_average, execution_time**
+Un ejemplo de fichero es [fps_dlib_test3.csv](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/dataFPS/dlibTest/fps_dlib_test3.csv), como podemos ver los datos se guardan de la forma: **fps_average, execution_time**
 
-Además he creado un script [plotDataFPS.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/plotData.py) que dibuja los datos de estos ficheros .csv en una gráfica, de esta manera podremos comparar el rendimiento de los distintos test.
+Además he creado un script [plotDataFPS.py](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/plotData.py) que dibuja los datos de estos ficheros .csv en una gráfica, de esta manera podremos comparar el rendimiento de los distintos test.
 
 El script recibe como argumento los **ficheros .csv a plottear** (mínimo 1)
 ```
@@ -60,7 +60,7 @@ Sin agregar nada de **carga computacional**, sólo mostrando la imagen recibida 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsBasic.png)
 
 #### Test 1
-El código de este test se puede encontrar en [test1.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/dlibTest/test1.py)
+El código de este test se puede encontrar en [test1.py](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/dlibTest/test1.py)
 
 Aquí realizaré una **prueba general** utilizando **dlib** tal como se recomienda, usando el **detector de caras incorporado** y el **detector de puntos faciales incorporado**. Como detector de caras dlib te da a escoger entre uno de los siguientes métodos:
 
@@ -79,7 +79,7 @@ Partir desde este punto para seguir desarrollando nuestro detector de expresione
 
 #### Test 2
 
-El código de este test se puede encontrar en [test2.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/dlibTest/test2.py)
+El código de este test se puede encontrar en [test2.py](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/dlibTest/test2.py)
 
 Estudiando qué es lo que **relentizaba** el funcionamiento del test1, descubrí que era el **detector de caras de dlib**. El detector de puntos faciales apenas merbaba el rendimiento del programa. Por lo tanto decidí cambiar dicho detector de caras por otro más rápido, el que viene incorporado en **OpenCv ([Haar cascades](https://www.cs.cmu.edu/~efros/courses/LBMV07/Papers/viola-cvpr-01.pdf))**
 
@@ -93,7 +93,7 @@ A parte de no tener un buen rendimiento computacionalmente hablando, tenía much
 
 #### Test 3
 
-El código de este test se puede encontrar en [test3.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/dlibTest/test3.py)
+El código de este test se puede encontrar en [test3.py](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/dlibTest/test3.py)
 
 Jugando con los **parámetros de la función detectMultiScale()** del detector de caras de OpenCv me di cuenta de que podía mejorar todavía más el rendimiento de nuestra aplicación. Cambiando el **scaleFactor** de **1.05** a **1.2** conseguí **multiplicar por 2 el rendimiento**, obteniendo una **media de 5.5fps**. Además se detectaban menos **falsos positivos**.
 
@@ -107,7 +107,7 @@ Aquí podemos ver una comparativa entre el test 1, 2 y 3.
 
 6fps como máximo me parecían **muy pocos**, y sobre todo me parecía poco que **únicamente mostrando la imagen por pantalla** el rendimiento del programa fuese de **20fps de media**. Entonces, investigando por internet descubrí que se podían usar **threads para mejorar la latencia** leyendo fotogramas de la PiCamera, **aumentando así los fps**. Más información en [este](https://www.pyimagesearch.com/2015/12/28/increasing-raspberry-pi-fps-with-python-and-opencv/) tutorial.
 
-El tutorial indica como crear una clase en la que se encapsula toda la lógica, la clase será [PiVideoStream](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/piVideoStream/PiVideoStream.py) que tendrá los siguientes métodos:
+El tutorial indica como crear una clase en la que se encapsula toda la lógica, la clase será [PiVideoStream](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/piVideoStream/PiVideoStream.py) que tendrá los siguientes métodos:
 * **start():** lanza el thread para leer frames
 * **read():** devuelve el último frame leído
 * **stop():** detiene el thread
@@ -120,7 +120,7 @@ Gracias a esta técnica, ahora **sin carga computacional** conseguimos partir de
 
 Hemos comprobado en el apartado anterior que **leer frames usando threads** mejora la **tasa de fotogramas por segundo en crudo**, lo incorporaremos ahora en el último [test de dlib](https://github.com/jmvega/tfg-jmartinez/wiki/Progreso-febrero-2022#test-3) para ver si existe una mejora.
 
-El código se encuentra en el [test4.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/dlibTest/test4.py)
+El código se encuentra en el [test4.py](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/dlibTest/test4.py)
 
 En la siguiente gráfica podemos ver una comparativa entre el **test 3** usando la **PiCamera de la forma tradicional** y el **test 4** **leyendo con threads**. Observamos que el rendimiento mejora de **5.5fps** a **7fps**.
 
@@ -137,7 +137,7 @@ pip3 install mediapipe-rpi4
 
 #### Test 1
 
-El código de este test se puede encontrar en [test1.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test1.py)
+El código de este test se puede encontrar en [test1.py](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/mediapipeTest/test1.py)
 
 Aquí realizaré una **prueba general** tal cómo se explica en el **tutorial** de la página oficial de **Google**. Podemos ver que obtenemos un rendimiento de unos **5.5fps de media**, pero una **detección de puntos faciales muy robusta.**
 
@@ -147,7 +147,7 @@ Aquí realizaré una **prueba general** tal cómo se explica en el **tutorial** 
 
 #### Test 2
 
-Ahora probaré el **mismo código** pero usando la clase [PiVideoStream](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/piVideoStream/PiVideoStream.py) para leer los frames de la Picamera, podemos ver que el **rendimiento aumenta un poco**. El código está en [test2.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test2.py).
+Ahora probaré el **mismo código** pero usando la clase [PiVideoStream](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/piVideoStream/PiVideoStream.py) para leer los frames de la Picamera, podemos ver que el **rendimiento aumenta un poco**. El código está en [test2.py](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/mediapipeTest/test2.py).
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/fpsMediapipeTest1Test2.png)
 
@@ -206,13 +206,13 @@ Podemos observar que **MediaPipe** sale **claramente victorioso** en todas las s
 
 Actualmente nuestro programa está compuesto por **dos hilos**. El primero de ellos se encarga de **leer frames de la PiCamera** y el segundo se encarga de **todo lo demás en nuestro main**.
 
-La nueva propuesta de mejora es crear **otro hilo** que se encargue de toda la **interfaz gráfica**, para ello he creado la clase [GraphicInterface.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/graphicInterface/GraphicInterface.py) que tiene los siguientes métodos:
+La nueva propuesta de mejora es crear **otro hilo** que se encargue de toda la **interfaz gráfica**, para ello he creado la clase [GraphicInterface.py](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/graphicInterface/GraphicInterface.py) que tiene los siguientes métodos:
 * **start()**: lanza el hilo que se encargará de mostrar por pantalla la interfaz gráfica continuamente.
 * **put_image(image)**: incluye la imagen pasada como argumento en la interfaz gráfica.
 * **put_text(text, location, color, size, thickness)**: incluye el texto pasado como argumento en la interfaz gráfica con los parámetros de configuración que se indican.
 * **stop()**: para la ejecución de la interfaz gráfica
 
-El nuevo código de este test se encuentra en [test3.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test3.py).
+El nuevo código de este test se encuentra en [test3.py](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/mediapipeTest/test3.py).
 
 Veamos ahora una **comparativa** entre el último **test 2** y este nuevo **test 3** con la mejora del hilo para la interfaz gráfica.
 
@@ -226,7 +226,7 @@ Viendo este panorama en el que en vez de mejorar el rendimiento lo hemos disminu
 
 ### Optimización 2 (cambio del dibujo de la malla)
 
-La **primera optimización** consiste en buscar la forma de **dibujar la malla de la cara que menos recursos consuma**. Para ello además creé una clase [FaceMesh](https://github.com/jmvega/tfg-jmartinez/blob/main/src/faceMesh/FaceMesh.py) en la que encapsularemos todo el código referente a la malla de la cara a partir de ahora. El código final de esta optimización lo podéis encontrar en [test4.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/facialLandmarkTests/mediapipeTest/test4.py)
+La **primera optimización** consiste en buscar la forma de **dibujar la malla de la cara que menos recursos consuma**. Para ello además creé una clase [FaceMesh](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/faceMesh/FaceMesh.py) en la que encapsularemos todo el código referente a la malla de la cara a partir de ahora. El código final de esta optimización lo podéis encontrar en [test4.py](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/facialLandmarkTests/mediapipeTest/test4.py)
 
 Veamos ahora una **comparativa** entre el **test 2** y este nuevo **test 4** con la optimizaión del dibujo de la malla de la cara.
 
@@ -280,7 +280,7 @@ Es un mapa **muy denso** con los **468 puntos**, por lo tanto **diseñaré mi pr
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/mapaMediaPipe.png)
 
-Gracias a este **nuevo mapa personalizado** tendremos a nuestra disposición, de una forma **fácil y rápida**, cada uno de los **índices** que necesitaremos. Acabaré probando con un **script** a dibujar cada uno de esos puntos en sus **respectivas coordenadas** para comprobar que he hecho bien el mapa. El script es [testIndexMediapipe.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/expressionRecognition/testIndexMediapipe.py).
+Gracias a este **nuevo mapa personalizado** tendremos a nuestra disposición, de una forma **fácil y rápida**, cada uno de los **índices** que necesitaremos. Acabaré probando con un **script** a dibujar cada uno de esos puntos en sus **respectivas coordenadas** para comprobar que he hecho bien el mapa. El script es [testIndexMediapipe.py](https://github.com/jmvega/tfg-jmartinez/tree/main/src/tests_and_researchs/emotion_detection_distances/tests/testIndexMediapipe.py).
 
 ![](https://github.com/jmvega/tfg-jmartinez/blob/main/wiki/febrero2022/mapaMediaPipeTest.png)
 
@@ -294,7 +294,7 @@ Empezaré creando un **mapa visual** como el del apartado anterior en el que rep
 
 Podemos ver que hemos pasado de tener que calcular **219024 distancias** a calcular **únicamente 32**, esto aumentará notablemente el **rendimiento**.
 
-Ahora que ya tenía la **idea planteada** me puse manos a la obra con el **script que generá nuestro dataset**, este será [datasetGenerator.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/expressionRecognition/datasetGenerator.py). Lo que realizará será **recorrerse los distintos directorios del dataset** [FER-2013](https://www.kaggle.com/msambare/fer2013?select=test) y **procesar cada una de las imágenes** obteniendo cada una de las **32 distancias** mencionadas anteriormente y **guardándolas** en [dataset.csv](https://github.com/jmvega/tfg-jmartinez/blob/main/src/expressionRecognition/dataset/dataset.csv) con sus respectivas **clases.**
+Ahora que ya tenía la **idea planteada** me puse manos a la obra con el **script que generá nuestro dataset**, este será [datasetGeneratorFER.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/tests_and_researchs/emotion_detection_distances/datasetGeneratorFER.py). Lo que realizará será **recorrerse los distintos directorios del dataset** [FER-2013](https://www.kaggle.com/msambare/fer2013?select=test) y **procesar cada una de las imágenes** obteniendo cada una de las **32 distancias** mencionadas anteriormente y **guardándolas** en [dataset.csv](https://github.com/jmvega/tfg-jmartinez/blob/main/src/tests_and_researchs/emotion_detection_distances/dataset/dataset.csv) con sus respectivas **clases.**
 
 El **formato** del fichero **.csv** será el siguiente:
 ```
@@ -319,7 +319,7 @@ Las **clases** estarán **numeradas** de la siguiente manera:
 * **Sad:** 4
 * **Surprise:** 5
 
-**Como último apunte:** para generar [dataset.csv](https://github.com/jmvega/tfg-jmartinez/blob/main/src/expressionRecognition/dataset/dataset.csv) he **procesado las imágenes** de la carpeta **"train"** de [FER-2013](https://www.kaggle.com/msambare/fer2013?select=test) porque he pensado **que con esa cantidad ya sería necesario**, posteriormente ya las dividiré en **"train" y "test"**. Además **no he usado** las imágenes de **"disgust"** porque había **muy pocas** y eso iba a dar **problemas** a la hora de entrenar nuestros modelos.
+**Como último apunte:** para generar [dataset.csv](https://github.com/jmvega/tfg-jmartinez/blob/main/src/tests_and_researchs/emotion_detection_distances/dataset/dataset.csv) he **procesado las imágenes** de la carpeta **"train"** de [FER-2013](https://www.kaggle.com/msambare/fer2013?select=test) porque he pensado **que con esa cantidad ya sería necesario**, posteriormente ya las dividiré en **"train" y "test"**. Además **no he usado** las imágenes de **"disgust"** porque había **muy pocas** y eso iba a dar **problemas** a la hora de entrenar nuestros modelos.
 
 Nuestro **primer dataset** finalmente entonces estará constituido por **24429 muestras** con **32 características** cada una de ellas y **6 posibles clases** cómo salida.
 ```
@@ -345,7 +345,7 @@ Una vez creado nuestro **dataset** ya estamos listos para hacer nuestros **prime
 * **Librería de Python:** sklearn
 * **Método de aprendizaje automático:** SVM (kernel rbf)
 
-El **script** en el que llevo a cabo el **entrenamiento** es [train.py](https://github.com/jmvega/tfg-jmartinez/blob/main/src/expressionRecognition/train.py). El dataset lo divido en: **80% datos para entrenamiento**, **20% para datos de test**.
+El **script** en el que llevo a cabo el **entrenamiento** es train.py. El dataset lo divido en: **80% datos para entrenamiento**, **20% para datos de test**.
 
 #### Resultados
 ```
